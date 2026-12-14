@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="与云笙同行，穿过水帘，到栖霞亭饮茶。探索 22 张原片、七处环景和三段影片。"><meta property="og:image" content="https://air-sage.github.io/yun-que-xing/img/still19.jpg"><link rel="icon" href="img/mini19.jpg"><title>云阙行 · 霁后｜影集</title>
+<style>
+*{box-sizing:border-box}html{background:#121715;color:#f3f0e6;color-scheme:dark}
+:root{--gold:#dbc49a;--edge:#e4e5cf29;--muted:#a7afa6;--song:"Songti SC","STSong",serif;--wide:min(94vw,1630px)}
+body{margin:0 auto;padding:0 clamp(0px,1.6vw,30px);width:var(--wide);font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+button,a{font:inherit;color:inherit;background:none;border:0;text-decoration:none;cursor:pointer;transition:background .18s,color .18s,opacity .2s}
+button{padding:0}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header,footer,nav,.gallery,.caption,.caption>div,.ends,.nav,.brand{display:flex;align-items:center}
+header,footer,.caption,.gallery{justify-content:space-between}
+header{min-height:80px;padding:13px 0;gap:20px;border-bottom:1px solid var(--edge)}
+h1,h2,p{margin:0}
+h1{font:600 29px var(--song);letter-spacing:.21em}
+.seal{background:#9b4331;padding:4px 3px;color:#ffecd3;font:600 13px/1.12 var(--song);writing-mode:vertical-rl;border:1px solid #d08268;outline:1px solid #963b28;outline-offset:2px}
+nav,.ends{gap:clamp(14px,2.6vw,53px)}
+nav button{color:var(--muted);letter-spacing:.06em;padding-block:7px;white-space:nowrap}
+nav button[aria-pressed=true]{color:var(--gold);border-bottom:1px solid}
+button:hover,a:hover{color:#fff8df}
+nav small{font-size:11px;font-variant-numeric:tabular-nums;margin-left:8px}
+.start{padding:7px 16px;border:1px solid #dbcaac96;background:#d9c29810;color:#edd7ae;white-space:nowrap;letter-spacing:.04em}
+.start:hover{background:var(--gold);color:#171a15}
+.play{font-size:11px;margin-right:7px}
+[hidden]{display:none!important}
+main{margin:clamp(12px,2.2vh,23px) auto 0;max-width:min(100%,max(65vw,108vh))}
+.stage{display:grid;place-items:center;position:relative;width:100%;background:#0b0e0d}
+#open,video{width:100%;display:block}
+#photo,video{display:block;max-height:max(55vh,calc(100svh - 318px));aspect-ratio:16/9;object-fit:contain;margin:auto;max-width:100%}
+#photo{width:auto;height:auto;max-width:100%;width:100%}
+#open,video{max-width:calc(max(55vh,100svh - 318px)*16/9)}
+#open{cursor:zoom-in}
+.caption{gap:20px;min-height:79px;padding:14px 0}
+.caption>div{gap:23px}
+.ink{font-size:13px;letter-spacing:.1em;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+.byline{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+#step{border-bottom:1px solid #dbc49a69;padding:2px 0 1px;color:var(--gold);letter-spacing:.06em;white-space:nowrap;font-size:13px}
+#step:hover{border-bottom-color:currentColor;color:#fff5d9}
+body.movie #step{display:none}
+h2{font:500 22px/1.1 var(--song);letter-spacing:.11em}
+p{margin-top:5px;color:#bdc5bc;font-size:13px;letter-spacing:.035em}
+.nav{gap:12px}
+.nav button,.nav a{border-radius:50%;width:39px;height:39px;border:1px solid #e9dac74a;display:grid;place-items:center;font-size:20px;color:var(--gold)}
+.nav button:hover,.nav a:hover{background:#fff2d81a}
+#strip{display:flex;gap:9px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin;scrollbar-color:#615b4a transparent}
+#strip button{width:clamp(92px,9.94vw,168px);flex-shrink:0;opacity:.56;position:relative}
+#strip button[aria-current=true],#strip button:hover{opacity:1}
+#strip button[aria-current=true]:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px var(--gold)}
+#strip img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+footer{border-top:1px solid var(--edge);color:var(--muted);font-size:12px;padding:14px 0 21px;margin-top:12px;letter-spacing:.08em}
+footer a{color:var(--gold)}
+body.movie main{max-width:min(100%,141vh)}
+body.movie #open,body.movie .gallery,body.movie #strip,body.movie .nav button,body.movie #counter{display:none}
+body.movie video{max-height:calc(100svh - 241px);max-width:calc((100svh - 241px)*16/9)}
+@media(max-width:860px){
+ header{display:grid;grid-template-columns:1fr auto;gap:10px 6px;min-height:0;padding:14px 0 8px}
+ h1{font-size:24px}.seal{font-size:11px}
+ nav{grid-column:1/3;grid-row:2;gap:clamp(13px,4vw,27px);flex-wrap:wrap;font-size:13px}
+ nav small{display:none}.start{font-size:13px;padding:6px 10px}
+ #photo,video,body.movie video{max-width:100%;height:auto;max-height:none}#open{max-width:100%}
+ .caption{align-items:flex-start;gap:10px}.caption>div{gap:11px;flex-wrap:wrap;align-items:flex-start}
+ .ink{font-size:11px}h2{font-size:19px}p{font-size:13px}
+ .nav{flex-wrap:nowrap!important;gap:6px!important}.nav button,.nav a{width:34px;height:34px}
+ footer{font-size:11px;gap:10px;flex-wrap:wrap}
+ #step{font-size:12px}
+ .byline{gap:6px 12px}
+}
+/* The projector takes over the window only while viewing a photograph. */
+#enlarge svg{width:17px;height:17px}
+html:has(#projector[open]){overflow:hidden}
+#projector{color:#f3f0e6;position:fixed;inset:0;margin:0;padding:0;border:none;width:100vw;height:100dvh;max-width:none;max-height:none;background:#060807;overflow:hidden;overscroll-behavior:none}
+#projector::backdrop{background:#060807}
+#table{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:zoom-in;user-select:none;-webkit-user-select:none}
+#table img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;transform-origin:center}
+#projector .glass{position:absolute;display:flex;align-items:center;gap:4px;opacity:1;transition:opacity .35s}
+#projector.dim .glass:not(:hover){opacity:0;pointer-events:none}
+#projector.dim #table{cursor:none!important}
+#projector .glass :is(a,button){display:grid;place-items:center;color:#fcfaee;min-width:38px;height:38px;line-height:1;white-space:nowrap}
+#projector .glass :is(a,button):hover{background:#f2e4cb29}
+#projector [hidden]{display:none!important}
+#projection-top{top:max(env(safe-area-inset-top),18px);right:clamp(12px,2.5vw,42px);background:#101614bb;backdrop-filter:blur(8px);border:1px solid #fff2;overflow:hidden;border-radius:4px;font-size:20px;letter-spacing:0}
+#projector #fit{font-size:12px;width:59px;letter-spacing:.05em;font-variant-numeric:tabular-nums}
+#still-lens svg{width:19px;height:19px}#projector #still-lens{border-left:1px solid #eee2}
+#projector #exit-view{font-weight:300;font-size:23px;border-left:1px solid #eee2}
+#projection-base{bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(8,11,10,.8));padding:56px clamp(17px,3.8vw,64px) max(env(safe-area-inset-bottom),27px);pointer-events:none}
+#projection-base>*{pointer-events:auto}
+#projection-title{font:500 clamp(20px,2vw,33px)/1.3 var(--song);letter-spacing:.13em}
+#projection-caption{flex:1;min-width:0;text-shadow:0 1px 6px #0007}
+#projection-info{font-variant-numeric:tabular-nums;color:#e3dfd6;letter-spacing:.055em;font-size:12px;margin-top:6px;white-space:nowrap}
+#projector #projection-in{margin-left:20px;padding:0 14px;letter-spacing:.1em;background:#181e1ab5;border:1px solid #e4e5cf88;border-radius:2px;font-size:13px}
+#projector #projection-in:hover{background:#e4dbc5;color:#141613}
+#projection-base button{border-radius:50%;font-size:20px}
+@media(max-width:650px){
+ #projection-base{flex-wrap:wrap;padding-bottom:max(env(safe-area-inset-bottom),17px)}
+ #projection-caption{flex-basis:100%;margin:0 0 4px 7px}
+ #projector #projection-in{margin-left:auto}
+ #projection-info{font-size:11px;letter-spacing:0}
+ .caption>.nav{gap:4px!important}
+ .nav button,.nav a{width:30px;height:30px;font-size:16px}
+ #enlarge svg{width:14px;height:14px}
+}
+@media(prefers-reduced-motion:reduce){#projector .glass{transition:none}}
+
+#options #ringTab{color:var(--muted);white-space:nowrap;letter-spacing:.05em;padding:7px 0}
+#options #ringTab:hover{color:var(--gold)}
+#ringTab i{display:inline-grid;place-items:center;border:1px solid currentColor;border-radius:50%;font-style:normal;width:29px;height:18px;font-size:10px;margin-right:6px;letter-spacing:0}
+html:has(#pano[open]){overflow:hidden}
+#pano{position:fixed;inset:0;margin:0;border:0;width:100vw;max-width:none;height:100svh;max-height:none;padding:0;background:#131715;color:#fff9ec;isolation:isolate;user-select:none;-webkit-user-select:none;overflow:hidden;--pad:clamp(22px,3.3vw,68px);--rWidth:min(calc(100vw - 2 * var(--pad)),1080px)}
+#pano::backdrop{background:#141815}
+#pano:fullscreen{height:100vh}
+#globe{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block;background:#161917;outline:0;opacity:1;transition:opacity .36s}
+#globe:active{cursor:grabbing}
+#pano[data-wait] #globe{opacity:.3}
+#globeStatus{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);color:#fff1dc;padding:.65em 1.3em;background:#17201dc9;border-radius:4px;pointer-events:none}
+#globeStatus:empty{display:none}
+#globeTop,#globeFoot,.rRow,.rLegend,.rTitle,#globeWheel{display:flex;align-items:center}
+#globeFoot,#globeTop{position:absolute;left:0;right:0;justify-content:space-between;pointer-events:none;transition:opacity .21s}
+#globeTop{top:0;align-items:flex-start;gap:11px;padding:max(var(--pad),env(safe-area-inset-top)) var(--pad) 10vh;background:linear-gradient(#06131187,transparent)}
+#globeFoot{bottom:0;flex-direction:column;padding:10vh 0 max(27px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#060e0b9e)}
+#pano .rRow,#pano #globeWheel,#pano #globePrints{pointer-events:auto}
+#pano.quiet .rUI{opacity:0}
+#pano.quiet .rUI *{pointer-events:none!important}
+#pano.quiet #globe{cursor:none}
+#pano .rTitle{font-family:var(--song);gap:16px;text-shadow:0 1px 10px #131614c7}
+#globeName{display:block;font-size:clamp(23px,2.5vw,37px);letter-spacing:.1em;font-weight:500;line-height:1.24}
+#globeIndex{color:#f0d6a3;font-size:16px;border:1px solid #e4d8bc99;line-height:1;padding:10px 7px;border-radius:2px;font-variant-numeric:tabular-nums;background:#1520205e}
+#globeCaption{display:block;margin-top:5px;letter-spacing:.07em;font-size:14px}
+#pano .rRow,#globeWheel{background:#111a17a8;-webkit-backdrop-filter:blur(17px);backdrop-filter:blur(17px);border:1px solid #f5e6c833;border-radius:5px}
+#pano .rRow button,#pano .rRow a{display:grid;place-items:center;min-width:42px;height:42px;padding:0 11px;white-space:nowrap}
+#pano .rRow button:hover,#pano .rRow a:hover,#pano .rRow [aria-pressed=true],#pano [aria-expanded=true]{background:#e7cea527;color:#f2d599}
+#pano .rRow svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.45;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#globePlay[aria-pressed=false] .pausemark,#globePlay[aria-pressed=true] .playmark{display:none}
+#pano #globeWalk{border-left:1px solid #eedfbd38;color:#f2d699;padding:0 16px}
+#pano .rLegend{width:var(--rWidth);justify-content:space-between;margin-bottom:15px}
+#globeHint{font-size:13px;letter-spacing:.09em;text-shadow:0 1px 5px #000,0 0 14px #000}
+#globeWheel{width:var(--rWidth);overflow-x:auto;scrollbar-width:none;justify-content:space-between;overscroll-behavior:contain;padding:3px}
+#globeWheel button{flex:1 0 auto;padding:11px 15px;letter-spacing:.08em;border-radius:3px;font-family:var(--song);font-size:17px}
+#globeWheel button:hover{background:#f1dcbb17}
+#globeWheel button[aria-current=true]{color:#19231f;background:#edd6ad}
+#globeWheel small{margin-right:11px;opacity:.72;font-size:12px;font-variant-numeric:tabular-nums}
+#globePrints{display:flex;max-width:var(--rWidth);gap:9px;overflow-x:auto;scrollbar-width:none;padding:9px;margin-bottom:16px;border-radius:5px;background:#121913ae;backdrop-filter:blur(8px)}
+#globePrints[hidden],#pano .rRow [hidden]{display:none!important}
+#globePrints button{min-width:clamp(120px,13.6vw,185px);flex:0 0 auto;font-family:var(--song);font-size:15px;line-height:1.9;letter-spacing:.07em}
+#globePrints img{display:block;width:clamp(120px,13.6vw,185px);aspect-ratio:16/9;object-fit:cover;border-radius:2px}
+#globePrints button:hover{color:#efca85}
+@media(max-width:1000px){#globeWheel button{padding:10px 11px}#globeWheel small{display:none}#options{gap:15px}#options small{display:none}}
+@media(max-width:735px),(max-height:530px){
+ #pano{--pad:14px}#globeCaption,#globeHint,#globeIndex{display:none}
+ #pano .rRow button,#pano .rRow a{height:37px;min-width:36px;padding:0 8px;font-size:13px}
+ #pano #globeWalk{padding:0 9px}#globeName{line-height:37px}
+ #pano .rLegend{margin-bottom:10px}#globeFoot{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+ #globeWheel button{font-size:15px;padding:9px 13px}#globePrints{margin-bottom:10px}
+ #globePrints button{min-width:110px}#globePrints img{width:110px}
+ #options{gap:16px}#options #ringTab i{display:none}
+}
+@media(max-width:440px){#pano .rTitle{min-width:0}#pano #globeName{font-size:20px;white-space:nowrap;letter-spacing:.045em}#globeTop .rRow{gap:1px}#pano #globeTop button{padding:0 6px;min-width:34px}}
+@media(max-width:380px){#options{gap:9px}#options button,#options #ringTab{font-size:12px}#globeFull{display:none!important}}
+@media(max-width:332px){#pano #globePlay{display:none}#pano .rLegend{gap:2px}}
+@media(max-width:974px){#globeHint{display:none}}
+@media(prefers-reduced-motion:reduce){#globeFoot,#globeTop,#globe{transition:none!important}}
+
+#cuts,#takeScenes,.sceneBrowse,#frameStep{display:flex;align-items:center}
+#cuts{gap:12px 26px;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--edge);font-size:13px;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+#takeScenes{flex:1;justify-content:flex-start;gap:clamp(12px,1.33vw,20px)}
+#takeScenes button{padding:9px 0 8px;white-space:nowrap;color:var(--muted);letter-spacing:.06em;border-bottom:1px solid transparent}
+#takeScenes button[aria-current=true]{color:var(--gold);border-bottom-color:currentColor}
+#takeScenes button:hover{color:#f2eee0}
+#takeScenes time{display:block;font-size:10px;letter-spacing:.035em;color:#b4b7ae;margin-top:3px;opacity:.85}
+.sceneBrowse{gap:clamp(12px,1.48vw,24px);justify-content:flex-end;flex-wrap:wrap}
+#frameStep{gap:5px}
+#frameNum{text-align:center;color:#c5c8bf;letter-spacing:.055em;min-width:72px;font-size:12px;white-space:nowrap}
+#frameStep button{width:28px;height:34px;display:grid;place-items:center}
+#frameStep svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.15;stroke-linejoin:round}
+#cuts button:disabled{opacity:.31;cursor:default}
+#exportFrame,#enterFrame{padding:9px 0;color:var(--gold);white-space:nowrap;letter-spacing:.062em}
+#exportFrame:hover,#enterFrame:hover{text-decoration:underline;text-underline-offset:4px}
+body.parallax.movie video{max-height:max(286px,calc(100svh - 322px));max-width:min(100%,calc(max(286px,100svh - 322px)*16/9))}
+@media(max-width:870px){
+ #cuts{gap:5px;padding-block:5px 8px}
+ #takeScenes,.sceneBrowse{min-width:100%;justify-content:space-between;gap:7px}
+ #frameStep{gap:1px}#frameStep button{width:23px}
+ body.parallax.movie video{max-width:100%;max-height:none;height:auto}
+}
+@media(max-width:350px){#cuts{font-size:11px}#frameNum{min-width:56px;font-size:10px}#frameStep button{width:20px}}
+
+
+@media(max-width:1110px){#options{gap:12px}#options small{display:none}}
+@media(max-width:515px){
+ #options{gap:6px;justify-content:space-between;width:100%}
+ #options .play,#options #ringTab i{display:none}
+ #options button,#options #ringTab{font-size:clamp(11px,3.45vw,13px);letter-spacing:.02em}
+}
+@media(max-width:370px){#options{gap:4px}#options button,#options #ringTab{font-size:11px;letter-spacing:0}}
+
+
+</style>
+<header>
+<div class="brand"><h1>云阙行</h1><span class="seal">霽後</span></div>
+<nav id="options" aria-label="展映方式"><button id="photos">渲染图集</button></nav>
+<a class="start" href="play.html">进入互动世界　↗</a>
+</header>
+<main>
+<div class="stage">
+<a id="open" title="打开原图" target="_blank"><img id="photo" alt=""></a>
+<video id="video" controls playsinline preload="metadata" hidden></video>
+</div>
+<section id="cuts" aria-label="从影片选机位" hidden>
+ <div id="takeScenes" aria-label="按镜头跳转"></div>
+ <div class="sceneBrowse">
+  <div id="frameStep">
+   <button type="button" id="framePrev" aria-label="上一帧" title="上一帧　,"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2v12M13 3l-7 5 7 5Z"/></svg></button>
+   <output id="frameNum" aria-label="当前帧" aria-live="off"></output>
+   <button type="button" id="frameNext" aria-label="下一帧" title="下一帧　."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 2v12M3 3l7 5-7 5Z"/></svg></button>
+  </div>
+  <button type="button" id="exportFrame" title="保存这一帧的 Blender 机位　B">导出机位</button>
+  <a id="enterFrame" target="_blank" rel="noopener" title="从这一帧进入三维漫游　E">走入此帧　↗</a>
+ </div>
+</section>
+
+<section class="caption"><div aria-live="polite">
+<span class="ink" id="counter"></span><div><div class="byline"><h2></h2><a id="step" title="从这张照片的机位开始实时漫游" hidden>走入此景　↗</a></div><p></p></div></div>
+<div class="nav"><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button>
+<button id="enlarge" aria-label="全屏看图" title="全屏看图　F"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2h6 M12 2h6v6 M18 12v6h-6 M8 18H2v-6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<a id="original" target="_blank" aria-label="打开原片" title="打开原片">↗</a></div>
+</section>
+<div id="strip" aria-label="照片目录"></div>
+</main>
+<footer><span id="medium">BLENDER　/　CYCLES　　场景实渲</span><span id="tip">方向键翻页　·　点击大图查看原片</span><a href="guide.html">游览说明 ↗</a></footer>
+<dialog id="projector" aria-label="查看渲染原片">
+ <div id="table"><img id="paper" alt="" draggable="false"></div>
+ <div id="projection-top" class="glass">
+   <button id="shrink" aria-label="缩小">−</button>
+   <button id="fit" title="适应窗口或缩放至原始像素">适应</button>
+   <button id="grow" aria-label="放大">+</button>
+   <button id="still-lens" aria-label="导出当前构图到 Blender" title="导出 Blender 机位和取景范围　B"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v10m-4-4 4 4 4-4"/></svg></button>
+   <button id="exit-view" aria-label="退出全屏看图" title="返回图集　Esc" autofocus>×</button>
+ </div>
+ <div id="projection-base" class="glass">
+   <div id="projection-caption" aria-live="polite"><div id="projection-title"></div><div id="projection-info"></div></div>
+   <button id="backwards" aria-label="上一张原片">←</button>
+   <button id="forwards" aria-label="下一张原片">→</button>
+   <a id="projection-in" href="">走入此景　↗</a>
+ </div>
+</dialog>
+
+<dialog id="pano" aria-labelledby="globeName">
+ <canvas id="globe" aria-label="拖动环视，滚轮缩放，左右方向键换景"></canvas>
+ <div id="globeStatus" aria-live="polite"></div>
+ <div id="globeTop" class="rUI">
+   <div class="rTitle">
+    <span id="globeIndex">01</span>
+    <div><b id="globeName"></b><small id="globeCaption"></small></div>
+   </div>
+   <div class="rRow">
+    <button id="globePlay" title="自动环视，空格" aria-label="自动环视" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 5 19 12 8 19 Z" class="playmark"/><path class="pausemark" d="M8 6v12m8-12v12"/></svg></button>
+    <button id="globeSave" title="保存当前画面，P" aria-label="保存当前画面"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4.2"/></svg></button>
+    <button id="globeLens" title="导出 Blender 机位，B" aria-label="导出 Blender 机位"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v10m-4-4 4 4 4-4"/></svg></button>
+    <button id="globeFull" title="切换全屏，F" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+    <button id="globeClose" title="回到影集，Esc" aria-label="回到影集"><svg viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+   </div>
+ </div>
+ <div id="globeFoot" class="rUI">
+  <section id="globePrints" hidden aria-label="此处的照片"></section>
+  <div class="rLegend"><div class="rRow">
+    <button id="globeOut" title="拉远" aria-label="拉远"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button id="globeReset" title="回到起始角度，R" aria-label="回到起始角度"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg></button>
+    <button id="globeIn" title="拉近" aria-label="拉近"><svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></button>
+   </div>
+   <span id="globeHint">拖动环视　·　滚轮变焦　·　B 导出机位　·　H 隐藏</span>
+   <div class="rRow">
+    <button id="globeRelated" aria-expanded="false" aria-controls="globePrints" title="查看相关照片，G">看近景</button>
+    <a id="globeWalk" href="play.html" title="沿此方向进入实时场景，E">从这里漫游　↗</a>
+   </div>
+  </div>
+  <div id="globeWheel" role="group" aria-label="切换地点"></div>
+ </div>
+</dialog>
+
+<script>
+const photos=[["浅渚候鱼", "一只白鹭停在芦苇之间，水面映出它的腿和附近的秋叶。", "original/01.png", "img/mini01.jpg"], ["云笙", "云笙回过身，天衡钟在她身后渐渐虚化。", "original/02.png", "img/mini02.jpg"], ["入水", "白鹭俯身觅食，喙尖碰水，第一圈涟漪刚刚散开。", "original/03.png", "img/mini03.jpg"], ["石上听雀", "两只树麻雀停在石栏上。栗色头顶、白颊和黑色颊斑在侧光下可见。", "original/04.png", "img/mini04.jpg"], ["游鱼", "透过水面看鳞片、溪底的卵石和落叶。", "original/05.png", "img/mini05.jpg"], ["云边一席", "秋雨过后，檐下的石板还留着潮气。席上摆着瓜棱执壶和茶盏。", "original/06.png", "img/mini06.jpg"], ["水下", "从近岸的水草旁望向鲤鱼，水面上方的光随波纹游动。", "original/07.png", "img/mini07.jpg"], ["朱廊", "顺着廊柱看向远处，侧光透过格扇，落在石阶上。", "original/08.png", "img/mini08.jpg"], ["栖霞亭", "沿着晚秋的银杏树走到亭下。", "original/09.png", "img/mini09.jpg"], ["照影殿", "云笙在殿中抬手引光，照影客站在铜饰下。", "original/10.png", "img/mini10.jpg"], ["青衫客", "青衫客坐在瀑布前，等茶汤稍凉。", "original/11.png", "img/mini11.jpg"], ["玄衣客", "听风越过栖霞亭。", "original/12.png", "img/mini12.jpg"], ["照影客", "殿内灯火照亮了眉眼，高窗的冷光落在披肩上。", "original/13.png", "img/mini13.jpg"], ["垂虹瀑", "水从三道石口汇入桥上的浅渠，漫过堰顶，落进云海。", "original/14.png", "img/mini14.jpg"], ["天衡钟", "铜钟表面留有氧化的痕迹。", "original/15.png", "img/mini15.jpg"], ["携手", "跟着云笙离开问云崖。", "original/16.png", "img/mini16.jpg"], ["斟茶", "壶嘴近处，茶汤落入盏中。", "original/17.png", "img/mini17.jpg"], ["归来", "风雨平息，云层重新透出天光。", "original/18.png", "img/mini18.jpg"], ["问云崖", "云笙在松树下等你，晨光落在崖边的茅草上。", "original/19.png", "img/mini19.jpg"], ["饮茶", "云笙拢袖举盏。", "original/20.png", "img/mini20.jpg"], ["瓜棱执壶", "雨后的天光映在青釉上。", "original/21.png", "img/mini21.jpg"], ["檐下", "檐角悬着一只风铎。风吹动铎舌，铜声落在茶席外。", "original/22.png", "img/mini22.jpg"]],movies=[["看同游全片", "01:40", "随云笙御风", "从问云崖出发，穿过水帘，在栖霞亭为云笙斟茶。照影殿一段有短暂闪光。", "movie/tour.mp4", "WEBGL　/　24 FPS　　互动世界录制"], ["浅渚物候", "00:18", "浅渚物候", "两声雀鸣之后，白鹭探入水中。镜头跟着一尾鲤鱼游过浅滩。", "movie/river.mp4", "BLENDER　/　CYCLES　　场景实渲"], ["檐下一盏", "00:11", "檐下一盏", "栖霞亭的风铎响了。提起青瓷执壶，给云笙添一盏茶。", "movie/tea.mp4", "BLENDER　/　CYCLES　　场景实渲"]],live=true,$=id=>document.getElementById(id);
+const video=$('video'),strip=$('strip'),tabs=$('options'),medium=$('medium'),tip=$('tip');
+const label=i=>String(i).padStart(2,'0');
+let n=0,kind=0;
+// Light table for the original Cycles negatives, kept inline by the gallery builder.
+const shots={
+ "01": {"name":"bird","title":"浅渚候鱼","frame":1,"p":[2.048,239.851,0.79,-30.117151,-4.603738,0,7.77489],"focus":5.055,"aperture":4.65,"lens":0,"offer":false},
+ "02": {"name":"girl","title":"云笙","frame":37,"p":[-0.522,-20.77,12.753,-3.223516,1.145367,0,16.937905],"focus":1.54,"aperture":4.5,"lens":-1,"offer":false},
+ "03": {"name":"touch","title":"入水","frame":141,"p":[0.799,242.631,0.26,-37.12795,-3.566366,0,6.777114],"focus":2.05,"aperture":8,"lens":0,"offer":false},
+ "04": {"name":"rail","title":"石上听雀","frame":1168,"p":[6.401,246.898,1.201,-74.624677,-4.921161,0,11.228387],"focus":1.447,"aperture":9,"lens":2,"offer":false},
+ "05": {"name":"fish","title":"游鱼","frame":1,"p":[2.62,243.14,1.374,-61.820268,-47.690288,0,25.917896],"focus":1.88,"aperture":5.6,"lens":1,"offer":false},
+ "06": {"name":"meet","title":"云边一席","frame":1347,"p":[8.007,254.902,1.313,0.018042,-1.081938,0,34.113931],"focus":3.215,"aperture":5.6,"lens":-1,"offer":false},
+ "07": {"name":"under","title":"水下","frame":1,"p":[1.292,243.36,-0.119,42.771897,2.990244,0,36.175412],"focus":0.69,"aperture":5.6,"lens":3,"offer":false},
+ "08": {"name":"main","title":"朱廊","frame":480,"p":[6.8,81.9,2.72,8.471143,2.730985,0,39.760705],"focus":6.2,"aperture":4.5,"lens":-1,"offer":false},
+ "09": {"name":"pavilion","title":"栖霞亭","frame":1100,"p":[16.1,238.54,6.58,-23.659437,-8.989947,0,32.268802],"focus":20,"aperture":4.8,"lens":-1,"offer":false},
+ "10": {"name":"shrine","title":"照影殿","frame":1907,"p":[8.61,225.72,2.28,-6.097794,5.075224,0,31.417276],"focus":5.19,"aperture":5.6,"lens":-1,"offer":false},
+ "11": {"name":"host","title":"青衫客","frame":1334,"p":[8.684,257.651,1.213,-26.343055,1.75402,0,16.695912],"focus":1.623,"aperture":4.5,"lens":-1,"offer":false},
+ "12": {"name":"guest","title":"玄衣客","frame":1331,"p":[8.996,256.462,1.288,4.016092,0.072302,0,18.317523],"focus":1.508,"aperture":4.35,"lens":-1,"offer":false},
+ "13": {"name":"shadow","title":"照影客","frame":1908,"p":[8.19,230.14,2.47,10.560465,-2.854979,0,19.804562],"focus":1.593,"aperture":5.6,"lens":-1,"offer":false},
+ "14": {"name":"watergate","title":"垂虹瀑","frame":647,"p":[19.44,146.632,21.054,-38.269259,-22.115216,0,32.268802],"focus":18.78,"aperture":5.6,"lens":-1,"offer":false},
+ "15": {"name":"close","title":"天衡钟","frame":64,"p":[5.19,39.3,7.31,-34.546545,3.018068,0,31.417276],"focus":5.44,"aperture":4,"lens":-1,"offer":false},
+ "16": {"name":"216","title":"携手","frame":216,"p":[4.466007,28.309309,9.689361,-0.795266,1.184224,0.750351,59.838716],"focus":4.40084,"aperture":6.052,"lens":-1,"offer":false},
+ "17": {"name":"offer1407","title":"斟茶","frame":1407,"p":[7.91,256.695007,1.432163,-19.610004,-9.359988,0.0,43.999999],"focus":1.405,"aperture":3.8,"lens":-1,"offer":true},
+ "18": {"name":"2187","title":"归来","frame":2187,"p":[8.050165,225.499939,2.217741,-8.180491,0.113099,8e-06,52.93379],"focus":2.85282,"aperture":3.1,"lens":-1,"offer":false},
+ "19": {"name":"1","title":"问云崖","frame":1,"p":[0.0,-21.0,12.497,0.249999,-5.260021,0.0,52.599998],"focus":2.22,"aperture":4.8,"lens":-1,"offer":false},
+ "20": {"name":"sip","title":"饮茶","frame":1548,"p":[7.931,256.992,1.309,-48.956701,-2.793252,0,19.804562],"focus":1.46,"aperture":5,"lens":-1,"offer":false},
+ "21": {"name":"tea","title":"瓜棱执壶","frame":1332,"p":[8.66,256.74,1.075,-27.566934,-4.361032,0,21.630685],"focus":1.345,"aperture":3.5,"lens":-1,"offer":false},
+ "22": {"name":"eave","title":"檐下","frame":53,"p":[14.65,248.52,4.601,-25.504155,10.207266,0,31.417276],"focus":5.383,"aperture":6.3,"lens":-1,"offer":false}
+}
+,viewer=$('projector'),table=$('table'),paper=$('paper');
+let zoom=1,dx=0,dy=0,fadeTimer=0,press=null,normalScreen=false;
+const touches=new Map(),clamp=(x,low,high)=>Math.min(high,Math.max(low,x));
+function reveal(){
+ viewer.classList.remove('dim');clearTimeout(fadeTimer);
+ if(viewer.open)fadeTimer=setTimeout(()=>viewer.classList.add('dim'),2850);
+}
+function lensInfo(){
+ const k=label(n+1),view=shots[k],meta=[k+' / '+photos.length];
+ if(view){
+   const f=10.125/Math.tan(view.p[6]*Math.PI/360);
+   meta.push(Math.round(f*10)/10+' mm','ƒ/'+(Math.round(view.aperture*10)/10));
+ }
+ if(paper.naturalWidth)meta.push(paper.naturalWidth+' × '+paper.naturalHeight);
+ $('projection-info').textContent=meta.join('　·　');
+}
+function nominal(){
+ if(!paper.naturalWidth)return 1;
+ return Math.min(innerWidth/paper.naturalWidth,innerHeight/paper.naturalHeight);
+}
+function renderZoom(){
+ const ax=Math.max(0,(paper.naturalWidth*nominal()*zoom-innerWidth)/2);
+ const ay=Math.max(0,(paper.naturalHeight*nominal()*zoom-innerHeight)/2);
+ dx=clamp(dx,-ax,ax);dy=clamp(dy,-ay,ay);
+ paper.style.transform='translate('+dx+'px,'+dy+'px) scale('+zoom+')';
+ table.style.cursor=zoom>1.001?(press?'grabbing':'grab'):'zoom-in';
+ $('fit').textContent=zoom<=1.001?'适应':Math.round(zoom*nominal()*devicePixelRatio*100)+'%';
+}
+function magnify(value,x=innerWidth/2,y=innerHeight/2){
+ const next=clamp(value,1,7.5),ratio=next/zoom;
+ dx=dx*ratio+(x-innerWidth/2)*(1-ratio);dy=dy*ratio+(y-innerHeight/2)*(1-ratio);
+ zoom=next;renderZoom();reveal();
+}
+function originalSize(x,y){
+ const one=1/(nominal()*devicePixelRatio);
+ magnify(zoom>1.001?1:one>1.12?one:2,x,y);
+}
+function project(){
+ if(!viewer.open)return;
+ const [name,,src]=photos[n];paper.src=src;paper.alt=name;
+ $('projection-title').textContent=name;
+ $('projection-in').href=$('step').href;$('projection-in').hidden=!live;
+ touches.clear();press=null;zoom=1;dx=0;dy=0;
+ lensInfo();renderZoom();reveal();
+}
+paper.onload=()=>{if(viewer.open){lensInfo();renderZoom()}};
+function closeView(){
+ if(!viewer.open)return;
+ viewer.close();clearTimeout(fadeTimer);touches.clear();press=null;
+ paper.removeAttribute('src');
+ if(normalScreen&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ normalScreen=false;
+}
+function fullView(){
+ if(viewer.open){closeView();return}
+ viewer.showModal();project();
+ if(document.documentElement.requestFullscreen&&!document.fullscreenElement){
+   document.documentElement.requestFullscreen().then(()=>{normalScreen=true;renderZoom()}).catch(()=>{});
+ }
+}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&normalScreen)closeView()});
+window.addEventListener('resize',()=>{if(viewer.open)renderZoom()});
+viewer.oncancel=e=>{e.preventDefault();closeView()};
+viewer.onpointermove=reveal;
+viewer.onfocusin=reveal;
+$('enlarge').onclick=fullView;
+$('exit-view').onclick=closeView;
+$('fit').onclick=()=>originalSize();
+$('shrink').onclick=()=>magnify(zoom/1.36);
+$('grow').onclick=()=>magnify(zoom*1.36);
+$('backwards').onclick=()=>show(n-1);
+$('forwards').onclick=()=>show(n+1);
+table.onwheel=e=>{e.preventDefault();magnify(zoom*Math.exp(clamp(-e.deltaY*.0023,-.48,.48)),e.clientX,e.clientY)};
+function span(){
+ const [a,b]=[...touches.values()];
+ return {x:(a.x+b.x)*.5,y:(a.y+b.y)*.5,r:Math.hypot(a.x-b.x,a.y-b.y)};
+}
+table.onpointerdown=e=>{
+ if(e.button!==0)return;
+ table.setPointerCapture(e.pointerId);
+ touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ press=touches.size===1?{x:e.clientX,y:e.clientY,dx,dy}:null;
+ reveal();renderZoom();
+};
+table.onpointermove=e=>{
+ if(!touches.has(e.pointerId))return;
+ const old=touches.size===2?span():null;
+ touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(old){
+   const next=span();if(old.r<1)return;
+   magnify(zoom*next.r/old.r,old.x,old.y);
+   dx+=next.x-old.x;dy+=next.y-old.y;
+ }else if(press){dx=press.dx+e.clientX-press.x;dy=press.dy+e.clientY-press.y}
+ renderZoom();
+};
+table.onpointerup=e=>{
+ touches.delete(e.pointerId);
+ const p=press;press=null;if(!p)return;
+ const x=e.clientX-p.x,y=e.clientY-p.y;
+ if(zoom<=1.001&&Math.abs(x)>50&&Math.abs(y)<Math.abs(x)*.65)show(n+(x<0?1:-1));
+ else if(Math.hypot(x,y)<6)originalSize(e.clientX,e.clientY);
+ else renderZoom();
+};
+table.onpointercancel=e=>{touches.delete(e.pointerId);press=null;renderZoom()};
+// Save only a camera description. Off-axis crops keep their original axis,
+// entrance pupil and focus plane. The darkroom uses a smaller sensor window.
+function saveCamera(data){
+ const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});
+ const href=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=href;a.download='霁后机位 · '+data.title+(data.crop?' · 取景':'')+'.json';
+ a.click();setTimeout(()=>URL.revokeObjectURL(href),30000)
+}
+function printLens(){
+ const cur=shots[label(n+1)];if(!cur||kind)return;
+ const aspect=16/9,verticalAngle=cur.p[6],lens=18/(aspect*Math.tan(verticalAngle*Math.PI/360));
+ const subject=cur.lens>=0?'wildlife':cur.name==='216'?'flight':cur.offer||/^\d+$/.test(cur.name)?'route':'plate';
+ const record={format:'YUNQUE-CAMERA-1',title:cur.title,subject,frame:cur.frame,aspect,verticalAngle,
+    position:cur.p.slice(0,3),angles:cur.p.slice(3,6),lens,focus:cur.focus,aperture:cur.aperture,ev:0,offer:!!cur.offer};
+ if(viewer.open&&paper.complete&&paper.naturalWidth>0&&zoom>1.00001){
+   renderZoom();
+   const w=paper.naturalWidth*nominal()*zoom,h=paper.naturalHeight*nominal()*zoom;
+   const cx=.5-dx/w,cy=.5-dy/h;
+   // Clamp the sensor gate only in extremely thin or wide split windows.
+   let sx=Math.min(1,innerWidth/w),sy=Math.min(1,innerHeight/h);
+   sx=Math.max(sx,.03,sy*.22/aspect);
+   sy=Math.max(sy,sx*aspect/5.2);
+   record.crop=[clamp(cx-.5*sx,0,1-sx),clamp(cy-.5*sy,0,1-sy),sx,sy];
+ }
+ saveCamera(record);
+ if(viewer.open)reveal()
+}
+$('still-lens').onclick=printLens;
+function largeKeys(e){
+ if(e.code==='KeyB'&&!e.repeat){e.preventDefault();printLens();return true}
+ if(e.code==='KeyF'&&!e.repeat){e.preventDefault();fullView();return true}
+ if(e.code==='KeyE'&&live&&!e.repeat){e.preventDefault();$('step').click();return true}
+ if(!viewer.open)return false;
+ if(e.key==='Escape'){e.preventDefault();closeView()}
+ if(e.key==='+'||e.key==='=')magnify(zoom*1.36);
+ if(e.key==='-')magnify(zoom/1.36);
+ if(e.key==='0')magnify(1);
+ if(e.code==='KeyH'){clearTimeout(fadeTimer);viewer.classList.toggle('dim')}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(n+(e.key==='ArrowLeft'?-1:1))}
+ return true;
+}
+
+// Convert an index into the signed-off lens table. No numbers in a shared
+// link are interpreted as camera coordinates, aperture or world time.
+function takeFrame(collection,key,i){
+  if((key!=='r'&&key!=='t')||!Number.isInteger(i)||i<0)return null;
+  const reel=collection[key],frame=reel?.frames[i];
+  if(!frame)return null;
+  const cut=reel.cuts.find(c=>i>=c.first&&i<c.first+c.count);
+  if(!cut)return null;
+  return {
+    title:cut.name+' · '+String(i+1).padStart(3,'0'),
+    name:'cut-'+cut.id,film:key,index:i,
+    frame:frame[0],p:frame.slice(1,8),focus:frame[8],aperture:cut.f,
+    lens:cut.lens,offer:key==='t'
+  };
+}
+
+
+const cutRoom=(()=>{
+ const tracks={"r":{"title":"浅渚物候","fps":24,"cuts":[{"name":"应鸣","id":"perch","first":0,"count":90,"lens":2,"f":6.3,"mm":75,"rate":1},{"name":"引颈","id":"still","first":90,"count":85,"lens":0,"f":4.8,"mm":137,"rate":1},{"name":"点水","id":"dip","first":175,"count":52,"lens":0,"f":7.1,"mm":130,"rate":0.382},{"name":"洄游","id":"lap","first":227,"count":77,"lens":3,"f":7.1,"mm":28,"rate":1},{"name":"照水","id":"mirror","first":304,"count":62,"lens":1,"f":6.3,"mm":46,"rate":1},{"name":"归静","id":"rest","first":366,"count":76,"lens":0,"f":4.8,"mm":120,"rate":1}],"frames":[[139.0,6.399,246.766,1.309,-70.67916713,-8.49460388,0.0,15.37689554,1.59072864],[140.0,6.39754815,246.76627268,1.3084399,-70.67247013,-8.48184891,0.0,15.37689554,1.58922728],[141.0,6.39604438,246.76655512,1.30785976,-70.66551959,-8.46861004,0.0,15.37689554,1.58767239],[142.0,6.39448987,246.76684708,1.30726005,-70.65831952,-8.4548948,0.0,15.37689554,1.58606522],[143.0,6.39288581,246.76714835,1.30664123,-70.65087393,-8.4407107,0.0,15.37689554,1.58440701],[144.0,6.39123341,246.7674587,1.30600375,-70.6431868,-8.42606523,0.0,15.37689554,1.58269902],[145.0,6.38953385,246.76777791,1.30534809,-70.63526213,-8.41096587,0.0,15.37689554,1.5809425],[146.0,6.38778833,246.76810574,1.30467469,-70.6271039,-8.39542011,0.0,15.37689554,1.57913871],[147.0,6.38599805,246.76844199,1.30398402,-70.6187161,-8.3794354,0.0,15.37689554,1.57728889],[148.0,6.38416419,246.76878642,1.30327654,-70.61010271,-8.36301925,0.0,15.37689554,1.5753943],[149.0,6.38228795,246.76913881,1.30255271,-70.60126773,-8.34617915,0.0,15.37689554,1.57345619],[150.0,6.38037053,246.76949894,1.301813,-70.59221518,-8.32892261,0.0,15.37689554,1.57147581],[151.0,6.37841311,246.76986657,1.30105785,-70.58294906,-8.3112572,0.0,15.37689554,1.56945441],[152.0,6.3764169,246.7702415,1.30028774,-70.57347343,-8.29319047,0.0,15.37689554,1.56739325],[153.0,6.37438308,246.77062348,1.29950312,-70.56379234,-8.27473005,0.0,15.37689554,1.56529357],[154.0,6.37231285,246.77101231,1.29870445,-70.55390986,-8.2558836,0.0,15.37689554,1.56315663],[155.0,6.37020741,246.77140775,1.2978922,-70.5438301,-8.23665883,0.0,15.37689554,1.56098368],[156.0,6.36806794,246.77180957,1.29706682,-70.5335572,-8.21706349,0.0,15.37689554,1.55877597],[157.0,6.36589564,246.77221757,1.29622878,-70.52309531,-8.19710542,0.0,15.37689554,1.55653475],[158.0,6.36369171,246.77263151,1.29537853,-70.51244865,-8.17679251,0.0,15.37689554,1.55426127],[159.0,6.36145734,246.77305116,1.29451654,-70.50162143,-8.15613271,0.0,15.37689554,1.55195677],[160.0,6.35919371,246.77347631,1.29364326,-70.49061793,-8.13513407,0.0,15.37689554,1.54962251],[161.0,6.35690204,246.77390672,1.29275916,-70.47944247,-8.1138047,0.0,15.37689554,1.54725974],[162.0,6.3545835,246.77434219,1.2918647,-70.46809941,-8.09215282,0.0,15.37689554,1.5448697],[163.0,6.3522393,246.77478247,1.29096034,-70.45659315,-8.07018674,0.0,15.37689554,1.54245364],[164.0,6.34987062,246.77522735,1.29004653,-70.44492815,-8.04791484,0.0,15.37689554,1.54001281],[165.0,6.34747867,246.7756766,1.28912375,-70.43310892,-8.02534564,0.0,15.37689554,1.53754845],[166.0,6.34506463,246.77612999,1.28819245,-70.42114002,-8.00248774,0.0,15.37689554,1.5350618],[167.0,6.3426297,246.77658732,1.28725308,-70.40902608,-7.97934988,0.0,15.37689554,1.53255413],[168.0,6.34017507,246.77704834,1.28630612,-70.39677177,-7.95594089,0.0,15.37689554,1.53002665],[169.0,6.33770194,246.77751283,1.28535202,-70.38438183,-7.93226974,0.0,15.37689554,1.52748063],[170.0,6.33521149,246.77798058,1.28439124,-70.37186108,-7.90834552,0.0,15.37689554,1.5249173],[171.0,6.33270494,246.77845136,1.28342424,-70.35921439,-7.88417746,0.0,15.37689554,1.52233791],[172.0,6.33018346,246.77892493,1.28245149,-70.3464467,-7.85977493,0.0,15.37689554,1.51974369],[173.0,6.32764825,246.77940109,1.28147344,-70.33356303,-7.83514741,0.0,15.37689554,1.51710076],[174.0,6.3251005,246.7798796,1.28049055,-70.32056846,-7.81030457,0.0,15.37689554,1.51375236],[175.0,6.32254142,246.78036024,1.27950329,-70.30746816,-7.7852562,0.0,15.37689554,1.50950331],[176.0,6.31997219,246.78084279,1.27851211,-70.29426737,-7.76001225,0.0,15.37689554,1.50442415],[177.0,6.317394,246.78132702,1.27751748,-70.28097141,-7.73458284,0.0,15.37689554,1.49858557],[178.0,6.31480805,246.7818127,1.27651986,-70.26758568,-7.70897822,0.0,15.37689554,1.49205836],[179.0,6.31221554,246.78229962,1.2755197,-70.25411568,-7.68320885,0.0,15.37689554,1.48491351],[180.0,6.30961766,246.78278755,1.27451747,-70.24056696,-7.65728531,0.0,15.37689554,1.47722209],[181.0,6.3070156,246.78327626,1.27351363,-70.22694519,-7.6312184,0.0,15.37689554,1.46905537],[182.0,6.30441055,246.78376553,1.27250864,-70.21325612,-7.60501907,0.0,15.37689554,1.46048475],[183.0,6.30180372,246.78425514,1.27150296,-70.19950559,-7.57869845,0.0,15.37689554,1.45158177],[184.0,6.29919628,246.78474486,1.27049704,-70.18569952,-7.55226785,0.0,15.37689554,1.44241816],[185.0,6.29658945,246.78523447,1.26949136,-70.17184393,-7.52573877,0.0,15.37689554,1.43306578],[186.0,6.2939844,246.78572374,1.26848637,-70.15794496,-7.49912291,0.0,15.37689554,1.42359666],[187.0,6.29138234,246.78621245,1.26748253,-70.14400879,-7.47243214,0.0,15.37689554,1.414083],[188.0,6.28878446,246.78670038,1.2664803,-70.13004176,-7.44567853,0.0,15.37689554,1.40459716],[189.0,6.28619195,246.7871873,1.26548014,-70.11605026,-7.41887435,0.0,15.37689554,1.39521166],[190.0,6.283606,246.78767298,1.26448252,-70.10204081,-7.39203205,0.0,15.37689554,1.3859992],[191.0,6.28102781,246.78815721,1.26348789,-70.08802001,-7.36516431,0.0,15.37689554,1.37703262],[192.0,6.27845858,246.78863976,1.26249671,-70.07399456,-7.33828398,0.0,15.37689554,1.36838494],[193.0,6.2758995,246.7891204,1.26150945,-70.05997129,-7.31140412,0.0,15.37689554,1.36012937],[194.0,6.27335175,246.78959891,1.26052656,-70.04595709,-7.284538,0.0,15.37689554,1.35233923],[195.0,6.27081654,246.79007507,1.25954851,-70.03195899,-7.25769908,0.0,15.37689554,1.34508806],[196.0,6.26829506,246.79054864,1.25857576,-70.01798409,-7.23090104,0.0,15.37689554,1.33844951],[197.0,6.26578851,246.79101942,1.25760876,-70.00403962,-7.20415774,0.0,15.37689554,1.33249743],[198.0,6.26329806,246.79148717,1.25664798,-69.99013289,-7.17748327,0.0,15.37689554,1.3273058],[199.0,6.26082493,246.79195166,1.25569388,-69.97627133,-7.1508919,0.0,15.37689554,1.32294877],[200.0,6.2583703,246.79241268,1.25474692,-69.96246246,-7.12439813,0.0,15.37689554,1.31950063],[201.0,6.25593537,246.79287001,1.25380755,-69.94871391,-7.09801662,0.0,15.37689554,1.31686058],[202.0,6.25352133,246.7933234,1.25287625,-69.93503339,-7.07176227,0.0,15.37689554,1.3143254],[203.0,6.25112938,246.79377265,1.25195347,-69.92142875,-7.04565016,0.0,15.37689554,1.31181375],[204.0,6.2487607,246.79421753,1.25103966,-69.90790789,-7.01969557,0.0,15.37689554,1.3093269],[205.0,6.2464165,246.79465781,1.2501353,-69.89447885,-6.99391397,0.0,15.37689554,1.30686608],[206.0,6.24409796,246.79509328,1.24924084,-69.88114973,-6.96832103,0.0,15.37689554,1.30443255],[207.0,6.24180629,246.79552369,1.24835674,-69.86792876,-6.9429326,0.0,15.37689554,1.30202753],[208.0,6.23954266,246.79594884,1.24748346,-69.85482424,-6.91776472,0.0,15.37689554,1.29965228],[209.0,6.23730829,246.79636849,1.24662147,-69.84184455,-6.89283361,0.0,15.37689554,1.29730803],[210.0,6.23510436,246.79678243,1.24577122,-69.8289982,-6.86815566,0.0,15.37689554,1.29499604],[211.0,6.23293206,246.79719043,1.24493318,-69.81629374,-6.84374744,0.0,15.37689554,1.29271753],[212.0,6.23079259,246.79759225,1.2441078,-69.80373983,-6.81962569,0.0,15.37689554,1.29047376],[213.0,6.22868715,246.79798769,1.24329555,-69.79134521,-6.79580729,0.0,15.37689554,1.28826595],[214.0,6.22661692,246.79837652,1.24249688,-69.77911869,-6.77230932,0.0,15.37689554,1.28609535],[215.0,6.2245831,246.7987585,1.24171226,-69.76706916,-6.74914895,0.0,15.37689554,1.2839632],[216.0,6.22258689,246.79913343,1.24094215,-69.75520558,-6.72634354,0.0,15.37689554,1.28187074],[217.0,6.22062947,246.79950106,1.240187,-69.74353696,-6.70391055,0.0,15.37689554,1.2798192],[218.0,6.21871205,246.79986119,1.23944729,-69.73207242,-6.68186761,0.0,15.37689554,1.27780982],[219.0,6.21683581,246.80021358,1.23872346,-69.72082108,-6.66023241,0.0,15.37689554,1.27584384],[220.0,6.21500195,246.80055801,1.23801598,-69.70979216,-6.63902281,0.0,15.37689554,1.27392249],[221.0,6.21321167,246.80089426,1.23732531,-69.69899492,-6.61825672,0.0,15.37689554,1.27204701],[222.0,6.21146615,246.80122209,1.23665191,-69.68843865,-6.59795218,0.0,15.37689554,1.27021863],[223.0,6.20976659,246.8015413,1.23599625,-69.67813269,-6.57812729,0.0,15.37689554,1.2684386],[224.0,6.20811419,246.80185165,1.23535877,-69.66808642,-6.55880022,0.0,15.37689554,1.26670814],[225.0,6.20651013,246.80215292,1.23473995,-69.65830925,-6.53998921,0.0,15.37689554,1.26502849],[226.0,6.20495562,246.80244488,1.23414024,-69.64881061,-6.52171254,0.0,15.37689554,1.26340089],[227.0,6.20345185,246.80272732,1.2335601,-69.63959994,-6.50398853,0.0,15.37689554,1.26182656],[228.0,6.202,246.803,1.233,-69.6306867,-6.48683551,0.0,15.37689554,1.26030675],[47.0,1.63,239.639,0.726,-25.20647317,-3.99153212,0.0,8.4535331,5.117],[48.0,1.62846009,239.6412747,0.72452262,-25.19973536,-3.97721485,0.0,8.4535331,5.11414686],[49.0,1.62686195,239.64363539,0.72298939,-25.19273527,-3.96233966,0.0,8.4535331,5.11118585],[50.0,1.62520703,239.64607997,0.72140167,-25.18547827,-3.9469179,0.0,8.4535331,5.10811962],[51.0,1.62349672,239.64860636,0.71976082,-25.17796973,-3.93096094,0.0,8.4535331,5.10495078],[52.0,1.62173246,239.65121245,0.7180682,-25.17021503,-3.91448011,0.0,8.4535331,5.10168198],[53.0,1.61991567,239.65389615,0.71632518,-25.16221952,-3.89748677,0.0,8.4535331,5.09831583],[54.0,1.61804775,239.65665535,0.71453312,-25.15398858,-3.87999225,0.0,8.4535331,5.09485498],[55.0,1.61613014,239.65948796,0.71269339,-25.14552759,-3.86200793,0.0,8.4535331,5.09130205],[56.0,1.61416426,239.66239188,0.71080733,-25.13684194,-3.84354519,0.0,8.4535331,5.08765967],[57.0,1.61215151,239.66536502,0.70887633,-25.127937,-3.82461542,0.0,8.4535331,5.08393047],[58.0,1.61009333,239.66840528,0.70690173,-25.1188182,-3.80523004,0.0,8.4535331,5.08011709],[59.0,1.60799114,239.67151055,0.7048849,-25.10949093,-3.78540051,0.0,8.4535331,5.07622216],[60.0,1.60584634,239.67467875,0.7028272,-25.09996064,-3.76513831,0.0,8.4535331,5.0722483],[61.0,1.60366037,239.67790778,0.70073,-25.09023278,-3.74445496,0.0,8.4535331,5.06819815],[62.0,1.60143464,239.68119553,0.69859466,-25.08031279,-3.72336202,0.0,8.4535331,5.06407433],[63.0,1.59917057,239.68453991,0.69642253,-25.07020619,-3.7018711,0.0,8.4535331,5.05987949],[64.0,1.59686959,239.68793883,0.69421499,-25.05991846,-3.67999386,0.0,8.4535331,5.05561625],[65.0,1.59453311,239.69139018,0.69197339,-25.04945514,-3.657742,0.0,8.4535331,5.05128723],[66.0,1.59216255,239.69489187,0.68969909,-25.0388218,-3.6351273,0.0,8.4535331,5.04689508],[67.0,1.58975933,239.6984418,0.68739347,-25.02802401,-3.61216157,0.0,8.4535331,5.04244241],[68.0,1.58732487,239.70203788,0.68505787,-25.0170674,-3.5888567,0.0,8.4535331,5.03793187],[69.0,1.5848606,239.70567799,0.68269367,-25.00595759,-3.56522465,0.0,8.4535331,5.03336609],[70.0,1.58236793,239.70936006,0.68030223,-24.99470027,-3.54127745,0.0,8.4535331,5.02874769],[71.0,1.57984828,239.71308198,0.6778849,-24.98330115,-3.5170272,0.0,8.4535331,5.0240793],[72.0,1.57730307,239.71684166,0.67544305,-24.97176597,-3.49248606,0.0,8.4535331,5.01936356],[73.0,1.57473373,239.72063698,0.67297804,-24.9601005,-3.4676663,0.0,8.4535331,5.01460309],[74.0,1.57214166,239.72446587,0.67049124,-24.94831057,-3.44258026,0.0,8.4535331,5.00980054],[75.0,1.5695283,239.72832622,0.667984,-24.93640203,-3.41724035,0.0,8.4535331,5.00495852],[76.0,1.56689505,239.73221594,0.66545769,-24.92438077,-3.39165909,0.0,8.4535331,5.00007967],[77.0,1.56424335,239.73613292,0.66291367,-24.91225273,-3.36584908,0.0,8.4535331,4.99516662],[78.0,1.56157461,239.74007506,0.66035331,-24.90002389,-3.33982301,0.0,8.4535331,4.990222],[79.0,1.55889025,239.74404029,0.65777796,-24.88770027,-3.31359367,0.0,8.4535331,4.98524844],[80.0,1.5561917,239.74802648,0.65518899,-24.87528793,-3.28717396,0.0,8.4535331,4.98024857],[81.0,1.55348036,239.75203155,0.65258776,-24.86279299,-3.26057684,0.0,8.4535331,4.97522503],[82.0,1.55075766,239.7560534,0.64997562,-24.8502216,-3.23381542,0.0,8.4535331,4.97018044],[83.0,1.54802503,239.76008994,0.64735396,-24.83757996,-3.20690289,0.0,8.4535331,4.96511743],[84.0,1.54528387,239.76413905,0.64472412,-24.82487433,-3.17985253,0.0,8.4535331,4.96003864],[85.0,1.54253562,239.76819866,0.64208747,-24.81211101,-3.15267776,0.0,8.4535331,4.9549467],[86.0,1.53978168,239.77226665,0.63944537,-24.79929634,-3.12539209,0.0,8.4535331,4.94984423],[87.0,1.53702349,239.77634094,0.63679918,-24.78643673,-3.09800914,0.0,8.4535331,4.94473387],[88.0,1.53426245,239.78041942,0.63415027,-24.77353863,-3.07054264,0.0,8.4535331,4.93961825],[89.0,1.5315,239.7845,0.6315,-24.76060853,-3.04300645,0.0,8.4535331,4.9345],[90.0,1.52873755,239.78858058,0.62884973,-24.747653,-3.01541451,0.0,8.4535331,4.92938175],[91.0,1.52597651,239.79265906,0.62620082,-24.73467863,-2.9877809,0.0,8.4535331,4.92426613],[92.0,1.52321832,239.79673335,0.62355463,-24.72169209,-2.96011981,0.0,8.4535331,4.91915577],[93.0,1.52046438,239.80080134,0.62091253,-24.70870008,-2.93244554,0.0,8.4535331,4.9140533],[94.0,1.51771613,239.80486095,0.61827588,-24.69570936,-2.90477252,0.0,8.4535331,4.90896136],[95.0,1.51497497,239.80891006,0.61564604,-24.68272676,-2.87711527,0.0,8.4535331,4.90388257],[96.0,1.51224234,239.8129466,0.61302437,-24.66975914,-2.84948845,0.0,8.4535331,4.89881956],[97.0,1.50951964,239.81696845,0.61041224,-24.65681342,-2.82190682,0.0,8.4535331,4.89377497],[98.0,1.5068083,239.82097352,0.60781101,-24.64389658,-2.79438528,0.0,8.4535331,4.88875143],[99.0,1.50410975,239.82495971,0.60522204,-24.63101564,-2.76863124,0.0,8.4535331,4.88375156],[100.0,1.50142539,239.82892494,0.60264669,-24.6181777,-2.74846423,0.0,8.4535331,4.878778],[101.0,1.49875665,239.83286708,0.60008633,-24.60538987,-2.73369376,0.0,8.4535331,4.87383338],[102.0,1.49610495,239.83678406,0.59754231,-24.59265935,-2.72395522,0.0,8.4535331,4.86892033],[103.0,1.4934717,239.84067378,0.595016,-24.57999336,-2.71888228,0.0,8.4535331,4.86404148],[104.0,1.49085834,239.84453413,0.59250876,-24.56739921,-2.7181069,0.0,8.4535331,4.85919946],[105.0,1.48826627,239.84836302,0.59002196,-24.55488422,-2.72125938,0.0,8.4535331,4.85439691],[106.0,1.48569693,239.85215834,0.58755695,-24.54245579,-2.72796837,0.0,8.4535331,4.84963644],[107.0,1.48315172,239.85591802,0.5851151,-24.53012134,-2.73786087,0.0,8.4535331,4.8449207],[108.0,1.48063207,239.85963994,0.58269777,-24.51788837,-2.75056233,0.0,8.4535331,4.84025231],[109.0,1.4781394,239.86332201,0.58030633,-24.5057644,-2.7656966,0.0,8.4535331,4.83563391],[110.0,1.47567512,239.86696213,0.57794213,-24.49375701,-2.782886,0.0,8.4535331,4.83106812],[111.0,1.47324067,239.8705582,0.57560653,-24.48187383,-2.80175136,0.0,8.4535331,4.82655759],[112.0,1.47083745,239.87410813,0.57330091,-24.47012252,-2.82191204,0.0,8.4535331,4.82210492],[113.0,1.46846689,239.87760982,0.57102661,-24.45851079,-2.84298597,0.0,8.4535331,4.81771277],[114.0,1.46613041,239.88106117,0.56878501,-24.44704638,-2.86458971,0.0,8.4535331,4.81338375],[115.0,1.46382943,239.88446009,0.56657747,-24.43573709,-2.88633845,0.0,8.4535331,4.80912051],[116.0,1.46156536,239.88780447,0.56440534,-24.42459073,-2.9078461,0.0,8.4535331,4.80492567],[117.0,1.45933963,239.89109222,0.56227,-24.41361518,-2.92872532,0.0,8.4535331,4.80080185],[118.0,1.45715366,239.89432125,0.5601728,-24.40281834,-2.94858757,0.0,8.4535331,4.7967517],[119.0,1.45500886,239.89748945,0.5581151,-24.39220811,-2.96704315,0.0,8.4535331,4.79277784],[120.0,1.45290667,239.90059472,0.55609827,-24.38179248,-2.98370125,0.0,8.4535331,4.78888291],[121.0,1.45084849,239.90363498,0.55412367,-24.37157942,-2.99817003,0.0,8.4535331,4.78506953],[122.0,1.44883574,239.90660812,0.55219267,-24.36157695,-3.01005665,0.0,8.4535331,4.78134033],[123.0,1.44686986,239.90951204,0.55030661,-24.3517931,-3.01896732,0.0,8.4535331,4.77769795],[124.0,1.44495225,239.91234465,0.54846688,-24.34223594,-3.0245074,0.0,8.4535331,4.77414502],[125.0,1.44308433,239.91510385,0.54667482,-24.33291353,-3.02628139,0.0,8.4535331,4.77068417],[126.0,1.44126754,239.91778755,0.5449318,-24.32383399,-3.02389306,0.0,8.4535331,4.76731802],[127.0,1.43950328,239.92039364,0.54323918,-24.3150054,-3.01694547,0.0,8.4535331,4.76404922],[128.0,1.43779297,239.92292003,0.54159833,-24.3064359,-3.00504103,0.0,8.4535331,4.76088038],[129.0,1.43613805,239.92536461,0.54001061,-24.29813361,-2.98861671,0.0,8.4535331,4.75781415],[130.0,1.43453991,239.9277253,0.53847738,-24.29010665,-2.97206398,0.0,8.4535331,4.75485314],[131.0,1.433,239.93,0.537,-24.28236317,-2.95609529,0.0,8.4535331,4.752],[132.0,0.481,242.433,0.388,-26.19609839,-1.49897655,0.0,8.90693867,2.071],[132.382,0.48086967,242.43306516,0.38713984,-26.18250909,-1.56894273,0.0,8.90693867,2.07105213],[132.764,0.48073146,242.43313427,0.38622761,-26.16283039,-1.69492638,0.0,8.90693867,2.07110742],[133.146,0.48058567,242.43320716,0.38526543,-26.13784517,-1.86935002,0.0,8.90693867,2.07116573],[133.528,0.48043264,242.43328368,0.38425542,-26.10833611,-2.08463233,0.0,8.90693867,2.07122694],[133.91,0.48027268,242.43336366,0.38319971,-26.07508641,-2.33318383,0.0,8.90693867,2.07129093],[134.292,0.48010613,242.43344694,0.38210044,-26.03888033,-2.60740433,0.0,8.90693867,2.07135755],[134.674,0.47993329,242.43353336,0.38095971,-26.00050368,-2.89968254,0.0,8.90693867,2.07142668],[135.056,0.47975449,242.43362275,0.37977966,-25.96074417,-3.20239754,0.0,8.90693867,2.0714982],[135.438,0.47957006,242.43371497,0.37856242,-25.92039167,-3.50792178,0.0,8.90693867,2.07157197],[135.82,0.47938032,242.43380984,0.3773101,-25.88023834,-3.80862489,0.0,8.90693867,2.07164787],[136.202,0.47918558,242.43390721,0.37602484,-25.84107866,-4.09687765,0.0,8.90693867,2.07172577],[136.584,0.47898618,242.43400691,0.37470876,-25.80370936,-4.36505535,0.0,8.90693867,2.07180553],[136.966,0.47878242,242.43410879,0.37336398,-25.76892925,-4.60553984,0.0,8.90693867,2.07188703],[137.348,0.47857464,242.43421268,0.37199264,-25.7375389,-4.8107197,0.0,8.90693867,2.07197014],[137.73,0.47836316,242.43431842,0.37059685,-25.71034026,-4.97298808,0.0,8.90693867,2.07205474],[138.112,0.47814829,242.43442585,0.36917874,-25.68813618,-5.08473831,0.0,8.90693867,2.07214068],[138.494,0.47793037,242.43453481,0.36774044,-25.67172975,-5.13835729,0.0,8.90693867,2.07222785],[138.876,0.47770971,242.43464515,0.36628408,-25.66171002,-5.12830073,0.0,8.90693867,2.07231612],[139.258,0.47748663,242.43475668,0.36481177,-25.65364729,-5.09794542,0.0,8.90693867,2.07240535],[139.64,0.47726146,242.43486927,0.36332565,-25.64550683,-5.06729442,0.0,8.90693867,2.07249542],[140.022,0.47703452,242.43498274,0.36182784,-25.63730022,-5.03639132,0.0,8.90693867,2.07258619],[140.404,0.47680613,242.43509693,0.36032046,-25.62903906,-5.00527975,0.0,8.90693867,2.07267755],[140.786,0.47657661,242.43521169,0.35880564,-25.62073498,-4.9740034,0.0,8.90693867,2.07276936],[141.168,0.47634629,242.43532686,0.35728551,-25.61239958,-4.94260604,0.0,8.90693867,2.07286148],[141.55,0.47611548,242.43544226,0.35576219,-25.60407932,-4.91079187,0.0,8.90693867,2.07295381],[141.932,0.47588452,242.43555774,0.35423781,-25.59789519,-4.85803085,0.0,8.90693867,2.07304619],[142.314,0.47565371,242.43567314,0.35271449,-25.59491668,-4.77404371,0.0,8.90693867,2.07313852],[142.696,0.47542339,242.43578831,0.35119436,-25.59489632,-4.66138936,0.0,8.90693867,2.07323064],[143.078,0.47519387,242.43590307,0.34967954,-25.59758614,-4.52262771,0.0,8.90693867,2.07332245],[143.46,0.47496548,242.43601726,0.34817216,-25.60273774,-4.36032108,0.0,8.90693867,2.07341381],[143.842,0.47473854,242.43613073,0.34667435,-25.61010242,-4.17703543,0.0,8.90693867,2.07350458],[144.224,0.47451337,242.43624332,0.34518823,-25.61943127,-3.9753413,0.0,8.90693867,2.07359465],[144.606,0.47429029,242.43635485,0.34371592,-25.63047525,-3.75781441,0.0,8.90693867,2.07368388],[144.988,0.47406963,242.43646519,0.34225956,-25.64298528,-3.52703588,0.0,8.90693867,2.07377215],[145.37,0.47385171,242.43657415,0.34082126,-25.65671229,-3.28559224,0.0,8.90693867,2.07385932],[145.752,0.47363684,242.43668158,0.33940315,-25.67140729,-3.03607495,0.0,8.90693867,2.07394526],[146.134,0.47342536,242.43678732,0.33800736,-25.68682141,-2.7810798,0.0,8.90693867,2.07402986],[146.516,0.47321758,242.43689121,0.33663602,-25.70270593,-2.52320602,0.0,8.90693867,2.07411297],[146.898,0.47301382,242.43699309,0.33529124,-25.71881234,-2.26505528,0.0,8.90693867,2.07419447],[147.28,0.47281442,242.43709279,0.33397516,-25.73489229,-2.00923052,0.0,8.90693867,2.07427423],[147.662,0.47261968,242.43719016,0.3326899,-25.75069768,-1.75833492,0.0,8.90693867,2.07435213],[148.044,0.47242994,242.43728503,0.33143758,-25.76598059,-1.51497078,0.0,8.90693867,2.07442803],[148.426,0.47224551,242.43737725,0.33022034,-25.78049331,-1.28173863,0.0,8.90693867,2.0745018],[148.808,0.47206671,242.43746664,0.32904029,-25.79398828,-1.06123654,0.0,8.90693867,2.07457332],[149.19,0.47189387,242.43755306,0.32789956,-25.80621811,-0.85605969,0.0,8.90693867,2.07464245],[149.572,0.47172732,242.43763634,0.32680029,-25.81693547,-0.66880016,0.0,8.90693867,2.07470907],[149.954,0.47156736,242.43771632,0.32574458,-25.82589309,-0.5020472,0.0,8.90693867,2.07477306],[150.336,0.47141433,242.43779284,0.32473457,-25.83284368,-0.35838777,0.0,8.90693867,2.07483427],[150.718,0.47126854,242.43786573,0.32377239,-25.83753986,-0.24040736,0.0,8.90693867,2.07489258],[151.1,0.47113033,242.43793484,0.32286016,-25.83973407,-0.15069125,0.0,8.90693867,2.07494787],[151.482,0.471,242.438,0.322,-25.83917847,-0.09182593,0.0,8.90693867,2.075],[1.0,1.175,243.5,-0.047,52.72287716,-3.36014841,0.0,39.76070473,0.566],[2.0,1.17390521,243.49877467,-0.04704241,52.33001282,-3.37717571,0.0,39.76070473,0.56437723],[3.0,1.17266653,243.49745165,-0.04708486,51.86057357,-3.39806676,0.0,39.76070473,0.56238125],[4.0,1.17127712,243.4960269,-0.0471273,51.30965979,-3.4229946,0.0,39.76070473,0.56000316],[5.0,1.169731,243.49449637,-0.04716972,50.67270101,-3.45208684,0.0,39.76070473,0.55723989],[6.0,1.16802307,243.4928561,-0.04721218,49.94554661,-3.48541789,0.0,39.76070473,0.55409464],[7.0,1.16614922,243.49110218,-0.04725476,49.12458898,-3.52300018,0.0,39.76070473,0.55057717],[8.0,1.16410638,243.48923079,-0.04729763,48.20692522,-3.5647743,0.0,39.76070473,0.54670414],[9.0,1.16189259,243.48723821,-0.04734099,47.19056272,-3.61059875,0.0,39.76070473,0.54249932],[10.0,1.15950703,243.48512086,-0.0473851,46.07467183,-3.66023972,0.0,39.76070473,0.53799378],[11.0,1.15695006,243.4828753,-0.0474303,44.85988629,-3.7133621,0.0,39.76070473,0.53322607],[12.0,1.15422328,243.48049825,-0.04747695,43.54864704,-3.76952323,0.0,39.76070473,0.52824227],[13.0,1.15132952,243.47798659,-0.0475255,42.14557937,-3.82817111,0.0,39.76070473,0.52309605],[14.0,1.14827287,243.47533742,-0.04757645,40.65788539,-3.8886492,0.0,39.76070473,0.51784864],[15.0,1.1450587,243.472548,-0.04763035,39.09572589,-3.95020975,0.0,39.76070473,0.51256876],[16.0,1.14169361,243.46961585,-0.0476878,37.47255764,-4.01203729,0.0,39.76070473,0.50733252],[17.0,1.13818551,243.46653868,-0.04774948,35.80538719,-4.07328264,0.0,39.76070473,0.50222324],[18.0,1.1345435,243.46331447,-0.04781611,34.11490211,-4.13310639,0.0,39.76070473,0.49733123],[19.0,1.13077794,243.45994144,-0.04788844,32.42544706,-4.19072876,0.0,39.76070473,0.49275351],[20.0,1.12690036,243.45641806,-0.04796729,30.76482696,-4.24548038,0.0,39.76070473,0.4885935],[21.0,1.12292342,243.45274307,-0.04805352,29.1639407,-4.29684719,0.0,39.76070473,0.48496066],[22.0,1.1188609,243.44891551,-0.04814803,27.65627341,-4.34450147,0.0,39.76070473,0.48197008],[23.0,1.11472763,243.44493466,-0.04825176,26.25337603,-4.38822285,0.0,39.76070473,0.47964487],[24.0,1.11053943,243.44080013,-0.04836568,24.88030576,-4.42783426,0.0,39.76070473,0.47766901],[25.0,1.10631302,243.43651181,-0.04849078,23.5270701,-4.46373659,0.0,39.76070473,0.47600766],[26.0,1.10206601,243.43206989,-0.04862809,22.19198801,-4.49641869,0.0,39.76070473,0.47466173],[27.0,1.09781675,243.42747487,-0.04877865,20.87277147,-4.52640164,0.0,39.76070473,0.47363077],[28.0,1.09358431,243.42272755,-0.04894352,19.56657441,-4.55422897,0.0,39.76070473,0.47291299],[29.0,1.08938834,243.41782905,-0.04912375,18.27004921,-4.58045713,0.0,39.76070473,0.47250536],[30.0,1.08524903,243.4127808,-0.04932042,16.97941005,-4.60564626,0.0,39.76070473,0.47240357],[31.0,1.08118697,243.40758455,-0.04953459,15.69050226,-4.63035126,0.0,39.76070473,0.47260215],[32.0,1.07722308,243.40224236,-0.04976732,14.39887751,-4.65511297,0.0,39.76070473,0.47309448],[33.0,1.07337849,243.39675661,-0.05001965,13.09987457,-4.68044949,0.0,39.76070473,0.47387287],[34.0,1.06967445,243.39112998,-0.05029259,11.78870602,-4.70684755,0.0,39.76070473,0.47492861],[35.0,1.06613219,243.3853655,-0.05058715,10.46055081,-4.73475373,0.0,39.76070473,0.47625204],[36.0,1.06277287,243.37946647,-0.05090427,9.11065305,-4.76456577,0.0,39.76070473,0.47783262],[37.0,1.0596174,243.37343653,-0.05124488,7.73442708,-4.79662371,0.0,39.76070473,0.47965899],[38.0,1.05668639,243.36727963,-0.05160985,6.32756828,-4.8312013,0.0,39.76070473,0.48171904],[39.0,1.054,243.361,-0.052,4.88616908,-4.86849769,0.0,39.76070473,0.484],[40.0,1.05149512,243.35441156,-0.05242787,3.42336084,-4.90885575,0.0,39.76070473,0.48659348],[41.0,1.04909446,243.34735238,-0.05290304,1.95920018,-4.95152753,0.0,39.76070473,0.48957984],[42.0,1.04679629,243.33986393,-0.05342179,0.50044075,-4.99504734,0.0,39.76070473,0.49292833],[43.0,1.04459868,243.33198849,-0.05398031,-0.94638144,-5.03801071,0.0,39.76070473,0.49660747],[44.0,1.04249946,243.32376896,-0.05457471,-2.37505184,-5.07909509,0.0,39.76070473,0.50058528],[45.0,1.0404963,243.31524862,-0.05520109,-3.77976761,-5.11707691,0.0,39.76070473,0.5048294],[46.0,1.03858668,243.3064709,-0.05585548,-5.15521156,-5.15084459,0.0,39.76070473,0.50930728],[47.0,1.03676793,243.29747917,-0.05653396,-6.49660783,-5.17940733,0.0,39.76070473,0.51398638],[48.0,1.03503728,243.28831651,-0.05723258,-7.79975884,-5.20189982,0.0,39.76070473,0.51883432],[49.0,1.0333918,243.27902551,-0.05794745,-9.06106404,-5.21758326,0.0,39.76070473,0.52381904],[50.0,1.03182851,243.26964804,-0.05867473,-10.27752182,-5.22584314,0.0,39.76070473,0.52890896],[51.0,1.03034435,243.26022508,-0.05941067,-11.44671666,-5.22618445,0.0,39.76070473,0.53407315],[52.0,1.02893617,243.25079653,-0.06015158,-12.56679421,-5.21822495,0.0,39.76070473,0.53928149],[53.0,1.02760083,243.24140098,-0.06089392,-13.63642679,-5.20168717,0.0,39.76070473,0.54450478],[54.0,1.02633515,243.23207559,-0.06163423,-14.65477225,-5.17638971,0.0,39.76070473,0.5497149],[55.0,1.02513595,243.22285587,-0.06236924,-15.62142843,-5.14223825,0.0,39.76070473,0.55488495],[56.0,1.02400006,243.21377559,-0.0630958,-16.54095368,-5.09997197,0.0,39.76070473,0.56003214],[57.0,1.02292434,243.20486658,-0.06381095,-17.45457878,-5.05687073,0.0,39.76070473,0.56552102],[58.0,1.02190572,243.19615862,-0.0645119,-18.36526661,-5.01473584,0.0,39.76070473,0.57136572],[59.0,1.02094115,243.18767932,-0.06519605,-19.26521722,-4.97357948,0.0,39.76070473,0.57747692],[60.0,1.02002768,243.17945403,-0.06586102,-20.1474867,-4.93344772,0.0,39.76070473,0.58377007],[61.0,1.01916243,243.17150573,-0.06650463,-21.0059649,-4.89441229,0.0,39.76070473,0.59016567],[62.0,1.01834264,243.16385495,-0.06712493,-21.83534877,-4.8565626,0.0,39.76070473,0.59658958],[63.0,1.01756562,243.15651972,-0.06772016,-22.63111067,-4.81999852,0.0,39.76070473,0.60297325],[64.0,1.01682883,243.14951552,-0.06828884,-23.38946243,-4.78482385,0.0,39.76070473,0.6092539],[65.0,1.01612984,243.14285527,-0.06882969,-24.10731565,-4.75114073,0.0,39.76070473,0.61537472],[66.0,1.01546635,243.13654926,-0.06934168,-24.78223942,-4.71904491,0.0,39.76070473,0.62128498],[67.0,1.01483621,243.1306052,-0.06982399,-25.41241667,-4.68862201,0.0,39.76070473,0.62694009],[68.0,1.01423739,243.12502825,-0.07027608,-25.99660005,-4.6599446,0.0,39.76070473,0.63230166],[69.0,1.01366804,243.11982099,-0.07069758,-26.53406861,-4.63307014,0.0,39.76070473,0.63733748],[70.0,1.01312643,243.11498352,-0.07108841,-27.02458585,-4.60803959,0.0,39.76070473,0.64202149],[71.0,1.01261101,243.11051353,-0.07144866,-27.46835989,-4.58487662,0.0,39.76070473,0.64633369],[72.0,1.01212036,243.10640636,-0.07177867,-27.86600602,-4.56358747,0.0,39.76070473,0.65026],[73.0,1.01165324,243.10265512,-0.07207895,-28.21851189,-4.54416113,0.0,39.76070473,0.65379209],[74.0,1.01120852,243.09925078,-0.07235023,-28.52720514,-4.52656992,0.0,39.76070473,0.65692717],[75.0,1.01078526,243.09618233,-0.07259343,-28.79372344,-4.51077042,0.0,39.76070473,0.65966774],[76.0,1.01038264,243.09343691,-0.07280961,-29.01998629,-4.49670457,0.0,39.76070473,0.6620213],[77.0,1.01,243.091,-0.073,-29.20816838,-4.484301,0.0,39.76070473,0.664],[1.0,2.626,243.14,1.377,-61.76961773,-47.61325807,0.0,24.82671737,1.937],[2.0,2.6197988,243.13688856,1.37752038,-61.69297206,-47.63461109,0.0,24.82671737,1.93717346],[3.0,2.61328001,243.13361777,1.37806741,-61.61234177,-47.65700032,0.0,24.82671737,1.9373558],[4.0,2.60645441,243.13019303,1.37864019,-61.52785154,-47.68038024,0.0,24.82671737,1.93754673],[5.0,2.59933275,243.12661975,1.37923781,-61.43962615,-47.70470525,0.0,24.82671737,1.93774594],[6.0,2.5919258,243.12290333,1.37985937,-61.3477905,-47.72992981,0.0,24.82671737,1.93795312],[7.0,2.58424434,243.11904917,1.38050397,-61.2524697,-47.75600842,0.0,24.82671737,1.93816799],[8.0,2.57629911,243.11506266,1.3811707,-61.15378906,-47.78289566,0.0,24.82671737,1.93839023],[9.0,2.56810089,243.11094922,1.38185867,-61.05187416,-47.81054627,0.0,24.82671737,1.93861956],[10.0,2.55966045,243.10671425,1.38256696,-60.94685092,-47.83891518,0.0,24.82671737,1.93885565],[11.0,2.55098855,243.10236313,1.38329467,-60.83884557,-47.86795749,0.0,24.82671737,1.93909822],[12.0,2.54209595,243.09790129,1.3840409,-60.72798477,-47.89762861,0.0,24.82671737,1.93934697],[13.0,2.53299342,243.09333411,1.38480475,-60.61439555,-47.92788418,0.0,24.82671737,1.93960158],[14.0,2.52369173,243.08866701,1.38558531,-60.49820544,-47.95868019,0.0,24.82671737,1.93986177],[15.0,2.51420164,243.08390537,1.38638168,-60.3795424,-47.989973,0.0,24.82671737,1.94012723],[16.0,2.50453392,243.07905461,1.38719296,-60.25853493,-48.02171933,0.0,24.82671737,1.94039765],[17.0,2.49469934,243.07412012,1.38801824,-60.13531204,-48.05387632,0.0,24.82671737,1.94067275],[18.0,2.48470865,243.06910731,1.38885662,-60.01000328,-48.08640157,0.0,24.82671737,1.94095221],[19.0,2.47457263,243.06402158,1.38970719,-59.88273876,-48.11925314,0.0,24.82671737,1.94123573],[20.0,2.46430203,243.05886833,1.39056906,-59.75364918,-48.15238961,0.0,24.82671737,1.94152302],[21.0,2.45390764,243.05365296,1.39144132,-59.62286582,-48.18577006,0.0,24.82671737,1.94181377],[22.0,2.4434002,243.04838087,1.39232306,-59.49052058,-48.21935414,0.0,24.82671737,1.94210769],[23.0,2.43279049,243.04305747,1.39321339,-59.35674593,-48.25310208,0.0,24.82671737,1.94240446],[24.0,2.42208927,243.03768815,1.39411139,-59.22167498,-48.28697469,0.0,24.82671737,1.9427038],[25.0,2.41130732,243.03227832,1.39501617,-59.08544146,-48.3209334,0.0,24.82671737,1.94300539],[26.0,2.40045538,243.02683338,1.39592682,-58.94817969,-48.35494026,0.0,24.82671737,1.94330894],[27.0,2.38954424,243.02135873,1.39684244,-58.81002463,-48.38895799,0.0,24.82671737,1.94361415],[28.0,2.37858464,243.01585978,1.39776213,-58.67111183,-48.42294996,0.0,24.82671737,1.94392071],[29.0,2.36758737,243.01034192,1.39868498,-58.53157747,-48.45688023,0.0,24.82671737,1.94422833],[30.0,2.35656319,243.00481055,1.39961008,-58.3915583,-48.49071354,0.0,24.82671737,1.94453669],[31.0,2.34552286,242.99927108,1.40053654,-58.25119168,-48.52441531,0.0,24.82671737,1.94484551],[32.0,2.33447714,242.99372892,1.40146346,-58.11061553,-48.55795171,0.0,24.82671737,1.94515449],[33.0,2.32343681,242.98818945,1.40238992,-57.96996835,-48.59128959,0.0,24.82671737,1.94546331],[34.0,2.31241263,242.98265808,1.40331502,-57.82938917,-48.62439652,0.0,24.82671737,1.94577167],[35.0,2.30141536,242.97714022,1.40423787,-57.68901757,-48.6572408,0.0,24.82671737,1.94607929],[36.0,2.29045576,242.97164127,1.40515756,-57.54899365,-48.68979145,0.0,24.82671737,1.94638585],[37.0,2.27954462,242.96616662,1.40607318,-57.40945798,-48.72201821,0.0,24.82671737,1.94669106],[38.0,2.26869268,242.96072168,1.40698383,-57.27055164,-48.75389153,0.0,24.82671737,1.94699461],[39.0,2.25791073,242.95531185,1.40788861,-57.13241615,-48.78538257,0.0,24.82671737,1.9472962],[40.0,2.24720951,242.94994253,1.40878661,-56.99519346,-48.81646321,0.0,24.82671737,1.94759554],[41.0,2.2365998,242.94461913,1.40967694,-56.85902594,-48.84710601,0.0,24.82671737,1.94789231],[42.0,2.22609236,242.93934704,1.41055868,-56.72405636,-48.87728422,0.0,24.82671737,1.94818623],[43.0,2.21569797,242.93413167,1.41143094,-56.59042783,-48.90697175,0.0,24.82671737,1.94847698],[44.0,2.20542737,242.92897842,1.41229281,-56.45828383,-48.93614319,0.0,24.82671737,1.94876427],[45.0,2.19529135,242.92389269,1.41314338,-56.32776813,-48.96477374,0.0,24.82671737,1.94904779],[46.0,2.18530066,242.91887988,1.41398176,-56.19902481,-48.99283925,0.0,24.82671737,1.94932725],[47.0,2.17546608,242.91394539,1.41480704,-56.0721982,-49.02031613,0.0,24.82671737,1.94960235],[48.0,2.16579836,242.90909463,1.41561832,-55.94743289,-49.0471814,0.0,24.82671737,1.94987277],[49.0,2.15630827,242.90433299,1.41641469,-55.82487365,-49.0734126,0.0,24.82671737,1.95013823],[50.0,2.14700658,242.89966589,1.41719525,-55.70466547,-49.0989878,0.0,24.82671737,1.95039842],[51.0,2.13790405,242.89509871,1.4179591,-55.5869535,-49.12388558,0.0,24.82671737,1.95065303],[52.0,2.12901145,242.89063687,1.41870533,-55.47188302,-49.14808495,0.0,24.82671737,1.95090178],[53.0,2.12033955,242.88628575,1.41943304,-55.35959941,-49.17156535,0.0,24.82671737,1.95114435],[54.0,2.11189911,242.88205078,1.42014133,-55.25024816,-49.19430663,0.0,24.82671737,1.95138044],[55.0,2.10370089,242.87793734,1.4208293,-55.14397482,-49.21628896,0.0,24.82671737,1.95160977],[56.0,2.09575566,242.87395083,1.42149603,-55.04092497,-49.23749285,0.0,24.82671737,1.95183201],[57.0,2.0880742,242.87009667,1.42214063,-54.94124421,-49.25789905,0.0,24.82671737,1.95204688],[58.0,2.08066725,242.86638025,1.42276219,-54.84507814,-49.27748856,0.0,24.82671737,1.95225406],[59.0,2.07354559,242.86280697,1.42335981,-54.75257231,-49.29624253,0.0,24.82671737,1.95245327],[60.0,2.06671999,242.85938223,1.42393259,-54.66387223,-49.31414227,0.0,24.82671737,1.9526442],[61.0,2.0602012,242.85611144,1.42447962,-54.57912334,-49.33116914,0.0,24.82671737,1.95282654],[62.0,2.054,242.853,1.425,-54.49847096,-49.34730455,0.0,24.82671737,1.953],[145.0,0.713,240.693,0.494,-19.0246256,-3.07978203,0.0,9.64581611,3.827],[146.0,0.7115697,240.69063079,0.49379818,-18.9956676,-3.07539876,0.0,9.64581611,3.82870232],[147.0,0.71007915,240.68816179,0.49358786,-18.96551709,-3.07083411,0.0,9.64581611,3.83047634],[148.0,0.70853001,240.68559573,0.49336927,-18.93421075,-3.06609354,0.0,9.64581611,3.83232011],[149.0,0.70692393,240.68293534,0.49314264,-18.90178526,-3.06118249,0.0,9.64581611,3.83423164],[150.0,0.70526255,240.68018336,0.49290821,-18.86827731,-3.05610642,0.0,9.64581611,3.83620899],[151.0,0.70354752,240.67734252,0.49266621,-18.83372352,-3.05087078,0.0,9.64581611,3.83825019],[152.0,0.70178051,240.67441556,0.49241688,-18.79816051,-3.04548101,0.0,9.64581611,3.84035326],[153.0,0.69996315,240.67140521,0.49216044,-18.76162484,-3.03994255,0.0,9.64581611,3.84251625],[154.0,0.6980971,240.66831421,0.49189714,-18.72415301,-3.03426083,0.0,9.64581611,3.8447372],[155.0,0.696184,240.66514528,0.49162719,-18.68578144,-3.02844129,0.0,9.64581611,3.84701413],[156.0,0.69422552,240.66190117,0.49135084,-18.6465465,-3.02248934,0.0,9.64581611,3.84934509],[157.0,0.69222329,240.6585846,0.49106832,-18.60648445,-3.01641039,0.0,9.64581611,3.8517281],[158.0,0.69017898,240.65519831,0.49077986,-18.56563144,-3.00927663,0.0,9.64581611,3.85416121],[159.0,0.68809423,240.65174504,0.49048569,-18.52402354,-2.99663951,0.0,9.64581611,3.85664245],[160.0,0.68597069,240.64822752,0.49018605,-18.48169669,-2.97826078,0.0,9.64581611,3.85916986],[161.0,0.68381001,240.64464848,0.48988117,-18.43868672,-2.95453946,0.0,9.64581611,3.86174146],[162.0,0.68161384,240.64101066,0.48957128,-18.39502931,-2.9258738,0.0,9.64581611,3.8643553],[163.0,0.67938384,240.63731679,0.48925662,-18.35076001,-2.89266119,0.0,9.64581611,3.86700942],[164.0,0.67712165,240.63356961,0.48893741,-18.30591425,-2.8552982,0.0,9.64581611,3.86970184],[165.0,0.67482893,240.62977184,0.4886139,-18.26052727,-2.8141805,0.0,9.64581611,3.8724306],[166.0,0.67250732,240.62592623,0.48828631,-18.21463418,-2.76970287,0.0,9.64581611,3.87519375],[167.0,0.67015847,240.6220355,0.48795488,-18.16826991,-2.72225913,0.0,9.64581611,3.8779893],[168.0,0.66778404,240.6181024,0.48761983,-18.12146925,-2.67224216,0.0,9.64581611,3.88081531],[169.0,0.66538568,240.61412966,0.48728142,-18.07426678,-2.62004383,0.0,9.64581611,3.8836698],[170.0,0.66296504,240.61012,0.48693985,-18.02669693,-2.566055,0.0,9.64581611,3.88655081],[171.0,0.66052376,240.60607617,0.48659538,-17.97879394,-2.51066547,0.0,9.64581611,3.88945638],[172.0,0.6580635,240.60200089,0.48624822,-17.93059187,-2.45426395,0.0,9.64581611,3.89238454],[173.0,0.65558591,240.59789691,0.48589863,-17.88212459,-2.39723807,0.0,9.64581611,3.89533333],[174.0,0.65309264,240.59376696,0.48554681,-17.83342577,-2.33997429,0.0,9.64581611,3.89830078],[175.0,0.65058534,240.58961376,0.48519302,-17.78452889,-2.28285795,0.0,9.64581611,3.90128493],[176.0,0.64806567,240.58544006,0.48483749,-17.73546723,-2.22627316,0.0,9.64581611,3.90428381],[177.0,0.64553526,240.58124859,0.48448044,-17.68627389,-2.17060285,0.0,9.64581611,3.90729546],[178.0,0.64299577,240.57704208,0.4841221,-17.63698176,-2.11622872,0.0,9.64581611,3.91031792],[179.0,0.64044886,240.57282326,0.48376272,-17.58762351,-2.06353122,0.0,9.64581611,3.91334921],[180.0,0.63789617,240.56859488,0.48340253,-17.53823163,-2.01288954,0.0,9.64581611,3.91638738],[181.0,0.63533935,240.56435966,0.48304175,-17.48883839,-1.96468162,0.0,9.64581611,3.91943047],[182.0,0.63278006,240.56012034,0.48268062,-17.43947589,-1.9192841,0.0,9.64581611,3.92247649],[183.0,0.63021994,240.55587966,0.48231938,-17.39017598,-1.87707235,0.0,9.64581611,3.92552351],[184.0,0.62766065,240.55164034,0.48195825,-17.34097034,-1.83842049,0.0,9.64581611,3.92856953],[185.0,0.62510383,240.54740512,0.48159747,-17.29189044,-1.80370132,0.0,9.64581611,3.93161262],[186.0,0.62255114,240.54317674,0.48123728,-17.24296755,-1.7732864,0.0,9.64581611,3.93465079],[187.0,0.62000423,240.53895792,0.4808779,-17.19423273,-1.74754606,0.0,9.64581611,3.93768208],[188.0,0.61746474,240.53475141,0.48051956,-17.14571685,-1.72684935,0.0,9.64581611,3.94070454],[189.0,0.61493433,240.53055994,0.48016251,-17.0974506,-1.71156415,0.0,9.64581611,3.94371619],[190.0,0.61241466,240.52638624,0.47980698,-17.04946444,-1.7020571,0.0,9.64581611,3.94671507],[191.0,0.60990736,240.52223304,0.47945319,-17.00178867,-1.6955822,0.0,9.64581611,3.94969922],[192.0,0.60741409,240.51810309,0.47910137,-16.9544534,-1.68915234,0.0,9.64581611,3.95266667],[193.0,0.6049365,240.51399911,0.47875178,-16.90748853,-1.68277162,0.0,9.64581611,3.95561546],[194.0,0.60247624,240.50992383,0.47840462,-16.86092381,-1.67644411,0.0,9.64581611,3.95854362],[195.0,0.60003496,240.50588,0.47806015,-16.8147888,-1.67017385,0.0,9.64581611,3.96144919],[196.0,0.59761432,240.50187034,0.47771858,-16.76911287,-1.66396489,0.0,9.64581611,3.9643302],[197.0,0.59521596,240.4978976,0.47738017,-16.72392526,-1.65782122,0.0,9.64581611,3.96718469],[198.0,0.59284153,240.4939645,0.47704512,-16.67925501,-1.65174685,0.0,9.64581611,3.9700107],[199.0,0.59049268,240.49007377,0.47671369,-16.63513101,-1.64574573,0.0,9.64581611,3.97280625],[200.0,0.58817107,240.48622816,0.4763861,-16.59158201,-1.63982183,0.0,9.64581611,3.9755694],[201.0,0.58587835,240.48243039,0.47606259,-16.5486366,-1.63397907,0.0,9.64581611,3.97829816],[202.0,0.58361616,240.47868321,0.47574338,-16.50632323,-1.62822136,0.0,9.64581611,3.98099058],[203.0,0.58138616,240.47498934,0.47542872,-16.46467021,-1.62255262,0.0,9.64581611,3.9836447],[204.0,0.57918999,240.47135152,0.47511883,-16.42370573,-1.61697671,0.0,9.64581611,3.98625854],[205.0,0.57702931,240.46777248,0.47481395,-16.38345786,-1.61149751,0.0,9.64581611,3.98883014],[206.0,0.57490577,240.46425496,0.47451431,-16.34395452,-1.60611887,0.0,9.64581611,3.99135755],[207.0,0.57282102,240.46080169,0.47422014,-16.30522357,-1.60084463,0.0,9.64581611,3.99383879],[208.0,0.57077671,240.4574154,0.47393168,-16.26729273,-1.59567861,0.0,9.64581611,3.9962719],[209.0,0.56877448,240.45409883,0.47364916,-16.23018965,-1.59062462,0.0,9.64581611,3.99865491],[210.0,0.566816,240.45085472,0.47337281,-16.19394189,-1.58568647,0.0,9.64581611,4.00098587],[211.0,0.5649029,240.44768579,0.47310286,-16.15857691,-1.58086795,0.0,9.64581611,4.0032628],[212.0,0.56303685,240.44459479,0.47283956,-16.12412213,-1.57617285,0.0,9.64581611,4.00548375],[213.0,0.56121949,240.44158444,0.47258312,-16.09060489,-1.57160494,0.0,9.64581611,4.00764674],[214.0,0.55945248,240.43865748,0.47233379,-16.0580525,-1.56716798,0.0,9.64581611,4.00974981],[215.0,0.55773745,240.43581664,0.47209179,-16.0264922,-1.56286576,0.0,9.64581611,4.01179101],[216.0,0.55607607,240.43306466,0.47185736,-15.99595123,-1.55870201,0.0,9.64581611,4.01376836],[217.0,0.55446999,240.43040427,0.47163073,-15.96645678,-1.55468051,0.0,9.64581611,4.01567989],[218.0,0.55292085,240.42783821,0.47141214,-15.93803604,-1.550805,0.0,9.64581611,4.01752366],[219.0,0.5514303,240.42536921,0.47120182,-15.91071619,-1.54707924,0.0,9.64581611,4.01929768],[220.0,0.55,240.423,0.471,-15.88452444,-1.54350698,0.0,9.64581611,4.021]]},"t":{"title":"檐下一盏","fps":24,"cuts":[{"name":"檐风","id":"eave","first":0,"count":44,"lens":-1,"f":5.6,"mm":58,"rate":1},{"name":"入席","id":"sit","first":44,"count":40,"lens":-1,"f":5.2,"mm":34,"rate":1},{"name":"添茶","id":"pour","first":84,"count":52,"lens":-1,"f":6.3,"mm":41,"rate":0.8},{"name":"轻啜","id":"taste","first":136,"count":84,"lens":-1,"f":5.2,"mm":60,"rate":1},{"name":"回眸","id":"smile","first":220,"count":44,"lens":-1,"f":4.8,"mm":62,"rate":1}],"frames":[[1235.0,14.841,248.308,4.517,-24.81212945,7.76573296,0.0,19.8045623,5.54757348],[1236.0,14.83339855,248.31383332,4.5192215,-24.79757286,7.71417546,0.0,19.8045623,5.53919852],[1237.0,14.82521192,248.3201157,4.52161401,-24.78184148,7.65844234,0.0,19.8045623,5.53017937],[1238.0,14.81646867,248.32682524,4.5241692,-24.7649781,7.59868192,0.0,19.8045623,5.52054762],[1239.0,14.80719733,248.33394002,4.52687871,-24.74702539,7.53504213,0.0,19.8045623,5.51033481],[1240.0,14.79742645,248.34143815,4.52973422,-24.72802604,7.46767098,0.0,19.8045623,5.49957251],[1241.0,14.78718457,248.34929772,4.53272737,-24.70802287,7.39671701,0.0,19.8045623,5.48829228],[1242.0,14.77650025,248.35749683,4.53584983,-24.68705895,7.32232969,0.0,19.8045623,5.47652567],[1243.0,14.76540202,248.36601356,4.53909325,-24.66517771,7.24465987,0.0,19.8045623,5.46430422],[1244.0,14.75391844,248.37482601,4.54244928,-24.64242303,7.16386016,0.0,19.8045623,5.45165948],[1245.0,14.74207804,248.38391228,4.5459096,-24.61883934,7.08008533,0.0,19.8045623,5.43862297],[1246.0,14.72990937,248.39325046,4.54946585,-24.59447176,6.9934927,0.0,19.8045623,5.42522621],[1247.0,14.71744098,248.40281865,4.55310969,-24.56936613,6.90424245,0.0,19.8045623,5.41150072],[1248.0,14.70470141,248.41259495,4.55683279,-24.54356916,6.81249804,0.0,19.8045623,5.39747799],[1249.0,14.6917192,248.42255743,4.56062679,-24.51712849,6.71842648,0.0,19.8045623,5.38318952],[1250.0,14.67852291,248.43268421,4.56448336,-24.49009275,6.6221987,0.0,19.8045623,5.36866679],[1251.0,14.66514107,248.44295337,4.56839416,-24.4625117,6.52398981,0.0,19.8045623,5.35394125],[1252.0,14.65160224,248.45334301,4.57235084,-24.43443626,6.42397943,0.0,19.8045623,5.33904438],[1253.0,14.63793495,248.46383123,4.57634505,-24.40591859,6.32235193,0.0,19.8045623,5.3240076],[1254.0,14.62416776,248.47439612,4.58036847,-24.37701217,6.21929669,0.0,19.8045623,5.30886234],[1255.0,14.6103292,248.48501576,4.58441274,-24.34777185,6.11500834,0.0,19.8045623,5.29364003],[1256.0,14.59644782,248.49566827,4.58846952,-24.31825391,6.00968694,0.0,19.8045623,5.27837207],[1257.0,14.58255218,248.50633173,4.59253048,-24.2885161,5.90353821,0.0,19.8045623,5.26308984],[1258.0,14.5686708,248.51698424,4.59658726,-24.2586177,5.79677364,0.0,19.8045623,5.24782473],[1259.0,14.55483224,248.52760388,4.60063153,-24.22861955,5.68961068,0.0,19.8045623,5.2326081],[1260.0,14.54106505,248.53816877,4.60465495,-24.19858407,5.58227279,0.0,19.8045623,5.21747132],[1261.0,14.52739776,248.54865699,4.60864916,-24.16857529,5.47498956,0.0,19.8045623,5.20244572],[1262.0,14.51385893,248.55904663,4.61260584,-24.13865889,5.36799671,0.0,19.8045623,5.18756263],[1263.0,14.50047709,248.56931579,4.61651664,-24.10890214,5.26153614,0.0,19.8045623,5.17285338],[1264.0,14.4872808,248.57944257,4.62037321,-24.07937395,5.15585587,0.0,19.8045623,5.15834929],[1265.0,14.47429859,248.58940505,4.62416721,-24.05014483,5.05120998,0.0,19.8045623,5.14408166],[1266.0,14.46155902,248.59918135,4.62789031,-24.02128688,4.9478585,0.0,19.8045623,5.13008179],[1267.0,14.44909063,248.60874954,4.63153415,-23.99287374,4.84606726,0.0,19.8045623,5.11638096],[1268.0,14.43692196,248.61808772,4.6350904,-23.96498052,4.74610769,0.0,19.8045623,5.10301046],[1269.0,14.42508156,248.62717399,4.63855072,-23.93768379,4.64825658,0.0,19.8045623,5.09000156],[1270.0,14.41359798,248.63598644,4.64190675,-23.91106145,4.55279578,0.0,19.8045623,5.07738555],[1271.0,14.40249975,248.64450317,4.64515017,-23.88519268,4.46001186,0.0,19.8045623,5.06519368],[1272.0,14.39181543,248.65270228,4.64827263,-23.86015781,4.37019573,0.0,19.8045623,5.05345722],[1273.0,14.38157355,248.66056185,4.65126578,-23.83603822,4.28364216,0.0,19.8045623,5.04220744],[1274.0,14.37180267,248.66805998,4.65412129,-23.81291622,4.20064931,0.0,19.8045623,5.03147559],[1275.0,14.36253133,248.67517476,4.6568308,-23.79087486,4.12151817,0.0,19.8045623,5.02129293],[1276.0,14.35378808,248.6818843,4.65938599,-23.7699978,4.04655195,0.0,19.8045623,5.01169073],[1277.0,14.34560145,248.68816668,4.6617785,-23.75036916,3.97605541,0.0,19.8045623,5.00270025],[1278.0,14.338,248.694,4.664,-23.73207325,3.91033415,0.0,19.8045623,4.99435274],[1296.0,8.217,254.631,1.52,-4.08678048,-4.5311773,0.0,33.16644378,3.51],[1297.0,8.21072665,254.63677148,1.51739029,-3.99872312,-4.50034538,0.0,33.16644378,3.50304076],[1298.0,8.20392561,254.64302844,1.51456105,-3.90284178,-4.46675901,0.0,33.16644378,3.49549614],[1299.0,8.1966254,254.64974463,1.51152417,-3.79943781,-4.43052013,0.0,33.16644378,3.48739778],[1300.0,8.18885455,254.65689381,1.50829149,-3.68881189,-4.3917304,0.0,33.16644378,3.47877731],[1301.0,8.18064158,254.66444974,1.5048749,-3.57126533,-4.35049173,0.0,33.16644378,3.46966639],[1302.0,8.17201502,254.67238618,1.50128625,-3.44710117,-4.30690671,0.0,33.16644378,3.46009666],[1303.0,8.16300339,254.68067688,1.49753741,-3.31662534,-4.26107903,0.0,33.16644378,3.45009976],[1304.0,8.15363521,254.68929561,1.49364025,-3.18014775,-4.21311392,0.0,33.16644378,3.43970733],[1305.0,8.14393901,254.69821611,1.48960663,-3.03798334,-4.16311855,0.0,33.16644378,3.42895101],[1306.0,8.13394331,254.70741216,1.48544842,-2.89045307,-4.11120244,0.0,33.16644378,3.41786244],[1307.0,8.12367663,254.7168575,1.48117748,-2.73788491,-4.05747781,0.0,33.16644378,3.40647327],[1308.0,8.1131675,254.7265259,1.47680568,-2.58061475,-4.00205994,0.0,33.16644378,3.39481515],[1309.0,8.10244444,254.73639111,1.47234489,-2.41898727,-3.94506754,0.0,33.16644378,3.3829197],[1310.0,8.09153598,254.7464269,1.46780697,-2.25335682,-3.88662304,0.0,33.16644378,3.37081858],[1311.0,8.08047064,254.75660701,1.46320379,-2.08408815,-3.82685294,0.0,33.16644378,3.35854343],[1312.0,8.06927694,254.76690521,1.45854721,-1.91155717,-3.76588803,0.0,33.16644378,3.34612589],[1313.0,8.05798341,254.77729526,1.4538491,-1.73615162,-3.70386371,0.0,33.16644378,3.3335976],[1314.0,8.04661857,254.78775091,1.44912133,-1.55827169,-3.64092021,0.0,33.16644378,3.3209902],[1315.0,8.03521094,254.79824593,1.44437575,-1.37833057,-3.57720278,0.0,33.16644378,3.30833534],[1316.0,8.02378906,254.80875407,1.43962425,-1.19675492,-3.51286191,0.0,33.16644378,3.29566466],[1317.0,8.01238143,254.81924909,1.43487867,-1.01398529,-3.44805345,0.0,33.16644378,3.2830098],[1318.0,8.00101659,254.82970474,1.4301509,-0.83047642,-3.38293875,0.0,33.16644378,3.2704024],[1319.0,7.98972306,254.84009479,1.42545279,-0.64669751,-3.31768477,0.0,33.16644378,3.25787411],[1320.0,7.97852936,254.85039299,1.42079621,-0.46313232,-3.25246406,0.0,33.16644378,3.24545657],[1321.0,7.96746402,254.8605731,1.41619303,-0.28027927,-3.18745486,0.0,33.16644378,3.23318142],[1322.0,7.95655556,254.87060889,1.41165511,-0.0986513,-3.12284101,0.0,33.16644378,3.2210803],[1323.0,7.9458325,254.8804741,1.40719432,0.08122419,-3.05881188,0.0,33.16644378,3.20918485],[1324.0,7.93532337,254.8901425,1.40282252,0.25880572,-2.99556229,0.0,33.16644378,3.19752673],[1325.0,7.92505669,254.89958784,1.39855158,0.43353811,-2.9332923,0.0,33.16644378,3.18613756],[1326.0,7.91506099,254.90878389,1.39439337,0.60485299,-2.87220705,0.0,33.16644378,3.17504899],[1327.0,7.90536479,254.91770439,1.39035975,0.77216948,-2.81251643,0.0,33.16644378,3.16429267],[1328.0,7.89599661,254.92632312,1.38646259,0.93489502,-2.75443481,0.0,33.16644378,3.15390024],[1329.0,7.88698498,254.93461382,1.38271375,1.09242625,-2.69818066,0.0,33.16644378,3.14390334],[1330.0,7.87835842,254.94255026,1.3791251,1.24415014,-2.64397611,0.0,33.16644378,3.13433361],[1331.0,7.87014545,254.95010619,1.37570851,1.38944521,-2.5920465,0.0,33.16644378,3.12522269],[1332.0,7.8623746,254.95725537,1.37247583,1.52768289,-2.54261985,0.0,33.16644378,3.11660222],[1333.0,7.85507439,254.96397156,1.36943895,1.65822904,-2.49592624,0.0,33.16644378,3.10850386],[1334.0,7.84827335,254.97022852,1.36660971,1.78044562,-2.45219719,0.0,33.16644378,3.10095924],[1335.0,7.842,254.976,1.364,1.89369249,-2.411665,0.0,33.16644378,3.094],[1385.0,7.371,256.904,2.214,12.56841569,-44.00986472,0.0,27.74343814,1.49797729],[1385.8,7.36933355,256.90443085,2.21303897,12.6074308,-43.99135162,0.0,27.74343814,1.49715009],[1386.6,7.36737863,256.90483927,2.21209373,12.65335561,-43.969582,0.0,27.74343814,1.49637575],[1387.4,7.36511565,256.90522226,2.21116815,12.7066543,-43.94432374,0.0,27.74343814,1.49566159],[1388.2,7.3625281,256.90557939,2.21026149,12.76771106,-43.91537691,0.0,27.74343814,1.49500986],[1389.0,7.35960296,256.90591307,2.20936806,12.8368192,-43.8825785,0.0,27.74343814,1.4944173],[1389.8,7.35633111,256.90622872,2.20847686,12.91417245,-43.84580659,0.0,27.74343814,1.49387475],[1390.6,7.35270769,256.9065349,2.20757137,12.99985859,-43.80498351,0.0,27.74343814,1.49336688],[1391.4,7.3487323,256.90684339,2.20662941,13.09385534,-43.76007826,0.0,27.74343814,1.49287194],[1392.2,7.34440922,256.90716925,2.20562312,13.19602866,-43.71110805,0.0,27.74343814,1.49236174],[1393.0,7.33974754,256.90753077,2.20451896,13.30613332,-43.65813903,0.0,27.74343814,1.49180161],[1393.8,7.33476116,256.90794943,2.20327791,13.42381563,-43.6012862,0.0,27.74343814,1.49115049],[1394.6,7.3294688,256.90844973,2.20185564,13.54861814,-43.54071255,0.0,27.74343814,1.49036116],[1395.4,7.3238939,256.90905906,2.20020287,13.67998608,-43.47662755,0.0,27.74343814,1.4893805],[1396.2,7.31806447,256.90980745,2.19826578,13.81727526,-43.40928498,0.0,27.74343814,1.48814988],[1397.0,7.31201284,256.91072731,2.19598647,13.95976108,-43.33898019,0.0,27.74343814,1.48701358],[1397.8,7.30577545,256.91185311,2.19330352,14.10664843,-43.26604695,0.0,27.74343814,1.48694569],[1398.6,7.29939242,256.91322104,2.19015264,14.25708206,-43.19085392,0.0,27.74343814,1.48781212],[1399.4,7.29290727,256.91486861,2.18646739,14.41015717,-43.11380081,0.0,27.74343814,1.48941278],[1400.2,7.28636639,256.91683423,2.18217988,14.56492984,-43.03531445,0.0,27.74343814,1.49154589],[1401.0,7.27981862,256.91915675,2.17722161,14.72042726,-42.95584465,0.0,27.74343814,1.49400901],[1401.8,7.27331472,256.92187499,2.17152432,14.87565723,-42.87586018,0.0,27.74343814,1.49660011],[1402.6,7.26690684,256.92502724,2.16502089,15.02961706,-42.79584471,0.0,27.74343814,1.49911869],[1403.4,7.26064792,256.92865074,2.15764622,15.18130154,-42.71629298,0.0,27.74343814,1.50136693],[1404.2,7.2545911,256.93278117,2.14933818,15.32970995,-42.63770707,0.0,27.74343814,1.50315077],[1405.0,7.24878917,256.93745208,2.14003855,15.47385216,-42.56059293,0.0,27.74343814,1.50428113],[1405.8,7.24322956,256.94275255,2.12957895,15.61438088,-42.48457674,0.0,27.74343814,1.50446395],[1406.6,7.23757248,256.94900655,2.11732008,15.76025255,-42.4047951,0.0,27.74343814,1.50296295],[1407.4,7.2317924,256.9561613,2.10335873,15.91249551,-42.32067238,0.0,27.74343814,1.49977004],[1408.2,7.22592797,256.96409608,2.08792506,16.0704621,-42.23254454,0.0,27.74343814,1.49500806],[1409.0,7.22001782,256.97268772,2.07125387,16.23343323,-42.1407934,0.0,27.74343814,1.48880518],[1409.8,7.2141001,256.98181211,2.05358169,16.40061583,-42.04585026,0.0,27.74343814,1.4812918],[1410.6,7.20821217,256.99134567,2.03514397,16.57114224,-41.94819819,0.0,27.74343814,1.47259772],[1411.4,7.20239009,257.00116677,2.01617235,16.7440723,-41.8483729,0.0,27.74343814,1.46284926],[1412.2,7.19666833,257.01115715,1.99689205,16.91839819,-41.74696177,0.0,27.74343814,1.45216655],[1413.0,7.19107938,257.02120317,1.97751939,17.09305258,-41.64460065,0.0,27.74343814,1.44066096],[1413.8,7.18565344,257.03119707,1.95825946,17.2669201,-41.54196836,0.0,27.74343814,1.42843273],[1414.6,7.18041813,257.04103807,1.93930404,17.43885241,-41.43977848,0.0,27.74343814,1.41556873],[1415.4,7.17539821,257.05063334,1.92082963,17.60768648,-41.33876866,0.0,27.74343814,1.40214046],[1416.2,7.17061539,257.05989896,1.90299583,17.77226598,-41.23968729,0.0,27.74343814,1.38820233],[1417.0,7.16608812,257.06876059,1.88594388,17.93146499,-41.14327802,0.0,27.74343814,1.3737901],[1417.8,7.16183147,257.07715415,1.8697955,18.08421338,-41.05026254,0.0,27.74343814,1.35891962],[1418.6,7.15785703,257.08502621,1.85465204,18.22952281,-40.9613223,0.0,27.74343814,1.34395412],[1419.4,7.15417286,257.09233438,1.84059386,18.36651211,-40.87707994,0.0,27.74343814,1.33002042],[1420.2,7.1507835,257.09904736,1.8276801,18.49443086,-40.7980815,0.0,27.74343814,1.31724638],[1421.0,7.14769002,257.10514502,1.81594869,18.61267995,-40.72478031,0.0,27.74343814,1.30566574],[1421.8,7.14489009,257.11061814,1.80541674,18.72082778,-40.65752349,0.0,27.74343814,1.29529138],[1422.6,7.1423782,257.11546807,1.79608116,18.81862133,-40.59654197,0.0,27.74343814,1.28611623],[1423.4,7.14014578,257.11970625,1.78791973,18.9059912,-40.54194475,0.0,27.74343814,1.2781144],[1424.2,7.1381815,257.12335349,1.78089235,18.98305031,-40.49371763,0.0,27.74343814,1.27124258],[1425.0,7.13647155,257.12643911,1.77494267,19.05008621,-40.45172672,0.0,27.74343814,1.26544176],[1425.8,7.135,257.129,1.77,19.10754714,-40.41572656,0.0,27.74343814,1.26063915],[1487.0,7.995,256.898,1.377,-45.79685334,-9.538188,0.0,19.15684584,1.491],[1488.0,7.99451498,256.89879007,1.37647531,-45.80717221,-9.52147046,0.0,19.15684584,1.49074962],[1489.0,7.99399112,256.89965915,1.37589166,-45.8186991,-9.50293806,0.0,19.15684584,1.49049489],[1490.0,7.99342685,256.90061081,1.37524626,-45.83149267,-9.48250506,0.0,19.15684584,1.49023602],[1491.0,7.99282062,256.90164838,1.37453657,-45.84560654,-9.46009215,0.0,19.15684584,1.48997303],[1492.0,7.99217094,256.90277492,1.37376028,-45.86108873,-9.43562723,0.0,19.15684584,1.48970577],[1493.0,7.99147635,256.9039932,1.37291542,-45.87798117,-9.40904611,0.0,19.15684584,1.48943387],[1494.0,7.99073545,256.90530565,1.37200028,-45.89631917,-9.3802932,0.0,19.15684584,1.48915678],[1495.0,7.9899469,256.90671437,1.37101351,-45.91613102,-9.34932213,0.0,19.15684584,1.48887371],[1496.0,7.98910945,256.90822108,1.36995412,-45.93743751,-9.31609631,0.0,19.15684584,1.48858368],[1497.0,7.98822189,256.90982712,1.36882146,-45.96025162,-9.28058947,0.0,19.15684584,1.48828547],[1498.0,7.98728312,256.91153341,1.36761527,-45.98457817,-9.24278616,0.0,19.15684584,1.48797762],[1499.0,7.98629212,256.91334046,1.3663357,-46.01041347,-9.20268217,0.0,19.15684584,1.48765848],[1500.0,7.98524797,256.91524835,1.36498328,-46.03774512,-9.16028491,0.0,19.15684584,1.48732612],[1501.0,7.98414984,256.91725672,1.36355897,-46.07091564,-9.10790827,0.0,19.15684584,1.48697843],[1502.0,7.98299702,256.91936475,1.36206411,-46.11423746,-9.03790652,0.0,19.15684584,1.48661304],[1503.0,7.98178888,256.92157116,1.3605005,-46.16784877,-8.94999222,0.0,19.15684584,1.48622737],[1504.0,7.98052494,256.92387423,1.35887032,-46.23207566,-8.84352793,0.0,19.15684584,1.48581863],[1505.0,7.97920479,256.92627178,1.35717619,-46.3073231,-8.71770605,0.0,19.15684584,1.48538381],[1506.0,7.97782818,256.92876118,1.35542112,-46.39396446,-8.57173116,0.0,19.15684584,1.4849197],[1507.0,7.97639496,256.93133933,1.35360854,-46.4922361,-8.40499478,0.0,19.15684584,1.4844229],[1508.0,7.97490508,256.93400271,1.35174227,-46.60214288,-8.21723383,0.0,19.15684584,1.48388983],[1509.0,7.97335866,256.93674736,1.3498265,-46.72337894,-8.0086661,0.0,19.15684584,1.48331672],[1510.0,7.97175589,256.93956889,1.34786582,-46.85526736,-7.78009673,0.0,19.15684584,1.48269966],[1511.0,7.97009713,256.94246251,1.34586514,-46.99672102,-7.53299201,0.0,19.15684584,1.4820346],[1512.0,7.96838283,256.94542305,1.34382975,-47.14622598,-7.26951782,0.0,19.15684584,1.48131736],[1513.0,7.96661358,256.94844493,1.34176522,-47.30184734,-6.99254178,0.0,19.15684584,1.48054363],[1514.0,7.96479008,256.95152226,1.33967746,-47.4612567,-6.70559996,0.0,19.15684584,1.47970903],[1515.0,7.96291316,256.95464877,1.33757263,-47.6228431,-6.41085721,0.0,19.15684584,1.47880909],[1516.0,7.96098378,256.95781791,1.33545716,-47.79888374,-6.08497127,0.0,19.15684584,1.47783928],[1517.0,7.95900298,256.96102282,1.33333772,-47.99027685,-5.72638067,0.0,19.15684584,1.47679506],[1518.0,7.95697196,256.96425641,1.33122115,-48.19203763,-5.34469163,0.0,19.15684584,1.47567184],[1519.0,7.954892,256.96751132,1.32911451,-48.39864058,-4.95069002,0.0,19.15684584,1.47446506],[1520.0,7.95276449,256.97078,1.32702498,-48.60425704,-4.55587213,0.0,19.15684584,1.47317018],[1521.0,7.95059096,256.97405472,1.32495987,-48.80299142,-4.17196554,0.0,19.15684584,1.4717827],[1522.0,7.948373,256.97732761,1.32292658,-48.98910524,-3.81046422,0.0,19.15684584,1.47029822],[1523.0,7.94611232,256.98059068,1.32093256,-49.15722176,-3.48219687,0.0,19.15684584,1.46871242],[1524.0,7.94381073,256.98383585,1.31898528,-49.3025068,-3.19694126,0.0,19.15684584,1.4670211],[1525.0,7.94147012,256.98705502,1.31709222,-49.42082464,-2.96309069,0.0,19.15684584,1.46522021],[1526.0,7.93909246,256.99024003,1.31526082,-49.51071955,-2.78286537,0.0,19.15684584,1.46330587],[1527.0,7.93667983,256.99338277,1.31349841,-49.57661244,-2.64664882,0.0,19.15684584,1.46127438],[1528.0,7.93423436,256.99647517,1.31181226,-49.62294268,-2.54621149,0.0,19.15684584,1.45912229],[1529.0,7.93174076,256.99953092,1.3101979,-49.65400427,-2.47355071,0.0,19.15684584,1.45683049],[1530.0,7.92910021,257.0026711,1.30859137,-49.67473854,-2.41935079,0.0,19.15684584,1.45430814],[1531.0,7.92630774,257.00590686,1.306984,-49.68870419,-2.37707586,0.0,19.15684584,1.45155574],[1532.0,7.9233766,257.00922742,1.3053785,-49.69871028,-2.34159964,0.0,19.15684584,1.44859091],[1533.0,7.92032026,257.01262186,1.30377758,-49.70698089,-2.30886686,0.0,19.15684584,1.44543159],[1534.0,7.91715235,257.0160792,1.3021839,-49.71515565,-2.27589431,0.0,19.15684584,1.44209603],[1535.0,7.91388659,257.01958841,1.30060012,-49.72431822,-2.2407205,0.0,19.15684584,1.43860262],[1536.0,7.91053674,257.0231385,1.29902882,-49.73505275,-2.20230417,0.0,19.15684584,1.43496987],[1537.0,7.90711654,257.02671853,1.29747255,-49.74752631,-2.16037525,0.0,19.15684584,1.43121628],[1538.0,7.90363964,257.03031767,1.2959338,-49.76159387,-2.11524492,0.0,19.15684584,1.42736029],[1539.0,7.90011955,257.03392526,1.29441497,-49.77691978,-2.06758568,0.0,19.15684584,1.4234202],[1540.0,7.89656956,257.03753084,1.29291839,-49.79310817,-2.01819552,0.0,19.15684584,1.41941405],[1541.0,7.89300272,257.04112418,1.29144631,-49.8098321,-1.96776473,0.0,19.15684584,1.41535958],[1542.0,7.88943177,257.04469533,1.29000086,-49.82643472,-1.91731689,0.0,19.15684584,1.41127417],[1543.0,7.88586909,257.04823468,1.2885841,-49.84240699,-1.86760175,0.0,19.15684584,1.40717471],[1544.0,7.88232664,257.05173297,1.28719796,-49.85776701,-1.81868855,0.0,19.15684584,1.4030776],[1545.0,7.87881592,257.05518134,1.28584423,-49.87253281,-1.7706455,0.0,19.15684584,1.39899864],[1546.0,7.87534794,257.05857135,1.28452463,-49.88672233,-1.72353944,0.0,19.15684584,1.39495298],[1547.0,7.87193315,257.06189502,1.28324069,-49.90035338,-1.67743532,0.0,19.15684584,1.39095506],[1548.0,7.86858145,257.06514486,1.28199386,-49.91344359,-1.63239584,0.0,19.15684584,1.38701859],[1549.0,7.86530208,257.0683139,1.28078542,-49.92601041,-1.58848101,0.0,19.15684584,1.38315643],[1550.0,7.86210368,257.0713957,1.2796165,-49.93807101,-1.54574769,0.0,19.15684584,1.37938063],[1551.0,7.85899417,257.07438437,1.27848812,-49.9496423,-1.50424923,0.0,19.15684584,1.37570231],[1552.0,7.8559808,257.0772746,1.27740112,-49.96074089,-1.46403503,0.0,19.15684584,1.3721317],[1553.0,7.85307009,257.08006168,1.2763562,-49.97138299,-1.42515016,0.0,19.15684584,1.36867804],[1554.0,7.85026781,257.08274149,1.27535391,-49.98158442,-1.38763506,0.0,19.15684584,1.36534962],[1555.0,7.84757901,257.08531051,1.27439465,-49.9913606,-1.35152515,0.0,19.15684584,1.36215371],[1556.0,7.84500795,257.08776586,1.27347867,-50.00072642,-1.31685059,0.0,19.15684584,1.35909657],[1557.0,7.84255815,257.09010525,1.27260606,-50.0096963,-1.28363605,0.0,19.15684584,1.35618345],[1558.0,7.84023234,257.09232702,1.27177677,-50.01828411,-1.25190044,0.0,19.15684584,1.35341856],[1559.0,7.8380325,257.09443011,1.2709906,-50.02650312,-1.22165687,0.0,19.15684584,1.35080509],[1560.0,7.83595988,257.09641408,1.27024721,-50.03436603,-1.19291245,0.0,19.15684584,1.34834524],[1561.0,7.83401496,257.09827907,1.26954612,-50.04188488,-1.16566831,0.0,19.15684584,1.34604019],[1562.0,7.8321975,257.10002578,1.26888673,-50.04907105,-1.13991962,0.0,19.15684584,1.34389016],[1563.0,7.83050657,257.10165549,1.26826829,-50.05593528,-1.1156556,0.0,19.15684584,1.3418944],[1564.0,7.82894055,257.10317001,1.26768993,-50.06248757,-1.09285975,0.0,19.15684584,1.34005126],[1565.0,7.82749719,257.10457166,1.26715069,-50.06873725,-1.07150994,0.0,19.15684584,1.33835822],[1566.0,7.82617359,257.10586324,1.26664947,-50.07469292,-1.05157872,0.0,19.15684584,1.33681189],[1567.0,7.82496631,257.10704801,1.2661851,-50.08036246,-1.0330336,0.0,19.15684584,1.33540813],[1568.0,7.82387134,257.10812963,1.26575631,-50.08575304,-1.01583739,0.0,19.15684584,1.33414203],[1569.0,7.82288422,257.10911217,1.26536175,-50.09087108,-0.99994863,0.0,19.15684584,1.33300805],[1570.0,7.822,257.11,1.265,-50.09572234,-0.98532202,0.0,19.15684584,1.332],[1571.0,7.779,257.403,1.321,-58.96489135,-4.15321698,0.0,18.54979603,1.073],[1572.0,7.77691451,257.40056693,1.3211209,-58.83569982,-4.1531576,0.0,18.54979603,1.07327575],[1573.0,7.77466848,257.39794656,1.3212511,-58.70227389,-4.152116,0.0,18.54979603,1.07361326],[1574.0,7.77226973,257.39514802,1.32139016,-58.5658777,-4.14993759,0.0,18.54979603,1.07401729],[1575.0,7.76972611,257.39218046,1.32153762,-58.42759806,-4.14648909,0.0,18.54979603,1.07449144],[1576.0,7.76704543,257.389053,1.32169302,-58.28831935,-4.14166199,0.0,18.54979603,1.07503802],[1577.0,7.76423553,257.38577478,1.32185591,-58.1487033,-4.13537539,0.0,18.54979603,1.07565786],[1578.0,7.76130424,257.38235495,1.32202584,-58.00917377,-4.12757818,0.0,18.54979603,1.07635027],[1579.0,7.7582594,257.37880264,1.32220235,-57.86990684,-4.11825059,0.0,18.54979603,1.07711293],[1580.0,7.75510884,257.37512697,1.322385,-57.73082607,-4.10740514,0.0,18.54979603,1.07794188],[1581.0,7.75186038,257.37133711,1.32257331,-57.59160317,-4.09508684,0.0,18.54979603,1.0788315],[1582.0,7.74852185,257.36744216,1.32276685,-57.4516637,-4.08137294,0.0,18.54979603,1.07977458],[1583.0,7.7451011,257.36345129,1.32296515,-57.31019796,-4.06637194,0.0,18.54979603,1.08076236],[1584.0,7.74160595,257.35937361,1.32316777,-57.16617673,-4.0502221,0.0,18.54979603,1.08178463],[1585.0,7.73804423,257.35521827,1.32337425,-57.01837162,-4.03308939,0.0,18.54979603,1.08282989],[1586.0,7.73442378,257.35099441,1.32358413,-56.86537976,-4.0151649,0.0,18.54979603,1.08388545],[1587.0,7.73075242,257.34671116,1.32379696,-56.70565259,-3.99666174,0.0,18.54979603,1.08493766],[1588.0,7.72703799,257.34237765,1.32401229,-56.53752817,-3.97781158,0.0,18.54979603,1.08597209],[1589.0,7.72328832,257.33800304,1.32422966,-56.35926677,-3.95886063,0.0,18.54979603,1.08697372],[1590.0,7.71951123,257.33359644,1.32444862,-56.16908921,-3.94006544,0.0,18.54979603,1.08792725],[1591.0,7.71571457,257.329167,1.32466872,-55.96521742,-3.9216883,0.0,18.54979603,1.08881727],[1592.0,7.71190616,257.32472386,1.3248895,-55.74591668,-3.9039924,0.0,18.54979603,1.08962854],[1593.0,7.70809384,257.32027614,1.3251105,-55.51057317,-3.88681608,0.0,18.54979603,1.09035645],[1594.0,7.70428543,257.315833,1.32533128,-55.26488636,-3.86793088,0.0,18.54979603,1.09105237],[1595.0,7.70048877,257.31140356,1.32555138,-55.01107071,-3.84728725,0.0,18.54979603,1.09172416],[1596.0,7.69671168,257.30699696,1.32577034,-54.75048138,-3.82527156,0.0,18.54979603,1.09237021],[1597.0,7.69296201,257.30262235,1.32598771,-54.48451788,-3.8022738,0.0,18.54979603,1.09298912],[1598.0,7.68924758,257.29828884,1.32620304,-54.21460799,-3.77868074,0.0,18.54979603,1.09357968],[1599.0,7.68557622,257.29400559,1.32641587,-53.94219212,-3.75486931,0.0,18.54979603,1.09414088],[1600.0,7.68195577,257.28978173,1.32662575,-53.66870833,-3.73120028,0.0,18.54979603,1.09467195],[1601.0,7.67839405,257.28562639,1.32683223,-53.39557819,-3.70801234,0.0,18.54979603,1.09517233],[1602.0,7.6748989,257.28154871,1.32703485,-53.12419381,-3.68561674,0.0,18.54979603,1.09564167],[1603.0,7.67147815,257.27755784,1.32723315,-52.85590609,-3.6642924,0.0,18.54979603,1.09607984],[1604.0,7.66813962,257.27366289,1.32742669,-52.59201439,-3.64428179,0.0,18.54979603,1.09648692],[1605.0,7.66489116,257.26987303,1.327615,-52.33375778,-3.62578756,0.0,18.54979603,1.0968632],[1606.0,7.6617406,257.26619736,1.32779765,-52.08230791,-3.60896989,0.0,18.54979603,1.09720917],[1607.0,7.65869576,257.26264505,1.32797416,-51.83876366,-3.59394474,0.0,18.54979603,1.0975255],[1608.0,7.65576447,257.25922522,1.32814409,-51.60414746,-3.58078302,0.0,18.54979603,1.09781307],[1609.0,7.65295457,257.255947,1.32830698,-51.37940347,-3.56951061,0.0,18.54979603,1.09807287],[1610.0,7.65027389,257.25281954,1.32846238,-51.1653975,-3.56010936,0.0,18.54979603,1.09830607],[1611.0,7.64773027,257.24985198,1.32860984,-50.96291867,-3.55251904,0.0,18.54979603,1.09851396],[1612.0,7.64533152,257.24705344,1.3287489,-50.77268273,-3.54664018,0.0,18.54979603,1.09869793],[1613.0,7.64308549,257.24443307,1.3288791,-50.595337,-3.54233786,0.0,18.54979603,1.09885944],[1614.0,7.641,257.242,1.329,-50.43146683,-3.53944637,0.0,18.54979603,1.099]]}},enabled=true,rail=$('takeScenes'),line=$('cuts');
+ let key='',reel=null,ticket=0,lastDraw=-1,requested=null,vfc=0;
+ const index=seconds=>Math.max(0,Math.min(reel.frames.length-1,Math.floor(seconds*reel.fps+.0001)));
+ const frameNo=x=>String(x+1).padStart(3,'0');
+ const selected=()=>requested??(lastDraw>=0?lastDraw:index(video.currentTime));
+ function draw(i){
+   if(!reel)return;
+   if(i===lastDraw)return;
+   lastDraw=i;line.dataset.frame=String(i);
+   $('frameNum').textContent=frameNo(i)+' / '+reel.frames.length;
+   $('framePrev').disabled=i===0;$('frameNext').disabled=i>=reel.frames.length-1;
+   $('enterFrame').href='play.html#take='+key+'.'+i;
+   reel.cuts.forEach((s,j)=>rail.children[j].setAttribute('aria-current',String(i>=s.first&&i<s.first+s.count)));
+ }
+ function schedule(gen){
+    if(!video.requestVideoFrameCallback||gen!==ticket||!reel)return;
+    vfc=video.requestVideoFrameCallback((_,data)=>{
+      if(gen!==ticket||!reel)return;
+      if(requested==null&&!video.seeking)draw(index(data.mediaTime));
+      schedule(gen);
+    });
+ }
+ function seek(i,stop=true){
+    if(!reel||!video.readyState)return;
+    if(stop)video.pause();
+    requested=Math.max(0,Math.min(reel.frames.length-1,i));
+    draw(requested);
+    video.currentTime=(requested+.25)/reel.fps;
+ }
+ function move(d){if(reel)seek(selected()+d)}
+ function freeze(){
+   if(!reel)return;
+   video.pause();
+   // The presentation timestamp belongs to the last decoded frame.
+   // Do not recompute the frame number by rounding a playback clock.
+   const i=selected();draw(i);return takeFrame(tracks,key,i)
+ }
+ function save(){
+    const item=freeze();if(!item)return;
+    const p=item.p,aspect=16/9,verticalAngle=p[6];
+    saveCamera({format:'YUNQUE-CAMERA-1',title:item.title,subject:key==='r'?'wildlife':'plate',
+       frame:item.frame,position:p.slice(0,3),angles:p.slice(3,6),verticalAngle,aspect,
+       lens:18/(aspect*Math.tan(verticalAngle*Math.PI/360)),focus:item.focus,
+       aperture:item.aperture,ev:0,offer:item.offer});
+ }
+ video.addEventListener('seeked',()=>{
+    if(!reel||video.seeking)return;
+    requested=null;draw(index(video.currentTime))
+ });
+ video.addEventListener('timeupdate',()=>{
+    if(reel&&requested==null&&!video.seeking&&!video.requestVideoFrameCallback)draw(index(video.currentTime));
+ });
+ video.addEventListener('ended',()=>{if(reel)draw(reel.frames.length-1)});
+ $('framePrev').onclick=()=>move(-1);$('frameNext').onclick=()=>move(1);
+ $('exportFrame').onclick=save;
+ $('enterFrame').onclick=()=>{freeze()};
+ function select(name){
+   ++ticket;if(vfc&&video.cancelVideoFrameCallback)video.cancelVideoFrameCallback(vfc);
+   vfc=0;requested=null;lastDraw=-1;key=Object.keys(tracks).find(k=>tracks[k].title===name)||'';
+   reel=tracks[key];rail.replaceChildren();line.hidden=!reel;
+   document.body.classList.toggle('parallax',!!reel);
+   $('enterFrame').hidden=!enabled;
+   if(!reel)return;
+   reel.cuts.forEach((s,j)=>{
+      const b=document.createElement('button'),t=document.createElement('time');
+      b.textContent=s.name;b.type='button';
+      const duration=Math.floor(s.first/reel.fps);
+      t.textContent=label(Math.floor(duration/60))+':'+label(duration%60);
+      b.append(t);b.title=s.name+'　'+s.mm+' mm　f/'+s.f;
+      b.onclick=()=>seek(s.first,video.paused);
+      rail.append(b)
+   });
+   draw(0);schedule(ticket);
+   tip.textContent='逗号、句号逐帧　·　B 导出机位'+(enabled?'　·　E 走入此帧':'')
+ }
+ function keydown(e){
+   if(!reel)return false;
+   if(e.code==='Comma')move(-1);
+   else if(e.code==='Period')move(1);
+   else if(e.code==='KeyB'){if(!e.repeat)save()}
+   else if(e.code==='KeyE'&&enabled){if(!e.repeat)$('enterFrame').click()}
+   else return false;
+   e.preventDefault();return true
+ }
+ return {select,keydown}
+})();
+
+function openTab(k){
+ kind=k;
+ for(let i=0;i<tabs.children.length;i++)tabs.children[i].setAttribute('aria-pressed',String(i===k));
+ document.body.classList.toggle('movie',!!k);video.hidden=!k;
+}
+function caption(name,line,source){
+ document.querySelector('h2').textContent=name;document.querySelector('p').textContent=line;$('original').href=source;
+}
+function show(i){
+ if(kind){cutRoom?.select(null);video.pause();video.removeAttribute('src');video.load()}
+ openTab(0);
+ n=(i+photos.length)%photos.length;
+ const [name,line,src]=photos[n];
+ $('photo').src='img/still'+label(n+1)+'.jpg';$('open').href=src;$('photo').alt=name;caption(name,line,src);
+ $('counter').textContent=label(n+1)+' / '+label(photos.length);
+ const id=src.slice(src.lastIndexOf('/')+1).slice(0,2);
+ $('step').hidden=!live;
+ $('step').href='play.html#plate='+id;
+ $('step').setAttribute('aria-label','从「'+name+'」的机位开始漫游');
+ if(history.replaceState)try{history.replaceState(null,'','#plate='+id)}catch(e){}
+ [...strip.children].forEach((b,k)=>b.setAttribute('aria-current',k===n));
+ const button=strip.children[n],rect=button.getBoundingClientRect(),area=strip.getBoundingClientRect();
+ if(rect.left<area.left||rect.right>area.right)strip.scrollLeft+=rect.left-area.left+rect.width/2-area.width/2;
+ medium.textContent='BLENDER　/　CYCLES　　场景实渲';
+ tip.textContent='方向键翻页　·　F 全屏看图　·　B 导出 Blender 机位';
+ project();
+}
+function play(i){
+ const [tab,time,title,line,source,engine]=movies[i];openTab(i+1);
+ caption(title,line,source);medium.textContent=engine;tip.textContent='双击画面全屏　·　空格暂停';
+ history.replaceState(null,'','#film='+['tour','river','tea'][i]);video.src=source;cutRoom?.select(title);video.play().catch(()=>{});
+}
+movies.forEach(([tab,time],i)=>{
+ const b=document.createElement('button');b.innerHTML='<span class="play">▶</span>'+tab+'<small>'+time+'</small>';b.onclick=()=>play(i);tabs.append(b)
+});
+photos.forEach(([name,,url,thumbnail],i)=>{
+ const b=document.createElement('button'),v=new Image();v.src=thumbnail||url;v.alt=name;v.decoding='async';b.onclick=()=>show(i);b.append(v);strip.append(b);
+});
+$('photos').onclick=()=>show(n);
+$('prev').onclick=()=>show(n-1);$('next').onclick=()=>show(n+1);
+// A still, photographed by a Cycles panoramic camera. The sphere has no network
+// dependencies and only decodes the current location. No draw loop while resting.
+function createSphere(records,path) {
+ const d=$('pano'),canvas=$('globe'),wheel=$('globeWheel'),note=$('globeStatus'),walk=$('globeWalk');
+ const prints=$('globePrints'),related=$('globeRelated'),play=$('globePlay');
+ const bound=(a,x,y)=>Math.max(x,Math.min(y,a)),rad=Math.PI/180;
+ const subjects=[[19,2,16],[15,16,2],[8,4,22],[14,9,19],[6,11,12,17,20,21,22,9],[10,13,18],[1,3,5,7,4]];
+ const initial=[6,0,6,6,6,4,6,2,4,5,4,4,5,3,1,1,4,5,0,4,4,4];
+ let ix=-1,heading,tilt,angle,img=null,dest=null,last=0,moving=false,serial=0,lastToken=0;
+ const keys=new Map();
+ const tab=document.createElement('a');
+ tab.id='ringTab';tab.innerHTML='<i>360°</i>七处环景';tab.href='#sphere';
+ tab.addEventListener('click',e=>{e.preventDefault();open(initial[n]??0)});tabs.append(tab);
+ const sceneLink='play.html#view=';
+ function reset(){[heading,tilt,,angle]=records[ix].p.slice(3)}
+ function degrees(a){return a<1.3?Math.min(90,angle*(1+Math.max(0,1.35-a)*.562)):angle}
+ function basis(w,h){
+   const y=heading*rad,x=tilt*rad,S=Math.sin,C=Math.cos,a=w/h;
+   const fov=degrees(a);
+   const v=Math.tan(fov*rad*.5),u=v*a;
+   return [C(y)*u,-S(y)*u,0,-S(y)*S(x)*v,-C(y)*S(x)*v,C(x)*v,S(y)*C(x),C(y)*C(x),S(x)]
+ }
+ function setup(){
+   const gl=canvas.getContext('webgl2',{antialias:false,depth:false,alpha:false,preserveDrawingBuffer:false});
+   if(!gl)return software();
+   const program=gl.createProgram();
+   function shader(k,code){
+     const s=gl.createShader(k);gl.shaderSource(s,code);gl.compileShader(s);
+     if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));
+     gl.attachShader(program,s);gl.deleteShader(s)
+   }
+   shader(gl.VERTEX_SHADER,`#version 300 es
+   out vec2 uv;
+   void main(){
+     vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);
+     gl_Position=vec4(p,0.,1.);uv=p;
+   }`);
+   shader(gl.FRAGMENT_SHADER,`#version 300 es
+   precision highp float;uniform mat3 basis;uniform sampler2D photo;
+   in vec2 uv;out vec4 pixel;
+   void main(){
+     vec3 v=normalize(basis*vec3(uv,1.));
+     vec2 at=vec2(.5+atan(v.x,v.y)*.159154943091895,.5-asin(clamp(v.z,-1.,1.))*.318309886183791);
+     vec2 dx=dFdx(at),dy=dFdy(at);dx.x-=round(dx.x);dy.x-=round(dy.x);
+     pixel=vec4(textureGrad(photo,at,dx,dy).rgb,1.);
+   }`);
+   gl.linkProgram(program);
+   if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+   const frame=gl.getUniformLocation(program,'basis');gl.useProgram(program);
+   let tex;
+   function free(){if(tex)gl.deleteTexture(tex);tex=null}
+   return {free,load(im){
+      free();tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+      const limit=gl.getParameter(gl.MAX_TEXTURE_SIZE);
+      if(im.width>limit){
+        const c=document.createElement('canvas');c.width=limit;c.height=Math.round(limit/2);
+        c.getContext('2d').drawImage(im,0,0,c.width,c.height);im=c;
+      }
+      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);
+      gl.generateMipmap(gl.TEXTURE_2D);
+      if(gl.getError()!==gl.NO_ERROR)throw Error('texture');
+   },draw(w,h,v){gl.viewport(0,0,w,h);gl.uniformMatrix3fv(frame,false,v);gl.drawArrays(gl.TRIANGLES,0,3)}}
+ }
+ // Local files on machines without WebGL use a perspective projection on the CPU.
+ function software(){
+   let scan,W,H;const c=canvas.getContext('2d',{alpha:false});
+   return {cpu:true,free(){scan=null},load(im){
+     const pic=document.createElement('canvas');
+     pic.width=W=Math.min(im.width,4096);pic.height=H=W/2;
+     const cx=pic.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0,W,H);
+     scan=new Uint32Array(cx.getImageData(0,0,W,H).data.buffer);
+     pic.width=pic.height=1;
+   },draw(w,h,m){
+     const frame=c.createImageData(w,h),p=new Uint32Array(frame.data.buffer);
+     const fx=W/(2*Math.PI),fy=-H/Math.PI;
+     for(let j=0,k=0;j<h;j++){
+       const b=1-(j+.5)*2/h,s=m[6]+b*m[3],t=m[7]+b*m[4],z=m[8]+b*m[5];
+       for(let i=0;i<w;i++){
+         const a=(i+.5)*2/w-1,x=s+a*m[0],y=t+a*m[1];
+         const u=(W/2+Math.atan2(x,y)*fx)|0;
+         const v=(H/2+Math.atan2(z,Math.sqrt(x*x+y*y))*fy)|0;
+         p[k++]=scan[Math.min(H-1,v)*W+(u%W)]
+       }
+     }
+     c.putImageData(frame,0,0)
+   }}
+ }
+ function paint(capture=false){
+   if(!d.open||!dest||!img||d.hasAttribute("data-wait"))return;
+   const w=d.clientWidth,h=d.clientHeight,cap=capture?3200:dest.cpu?((keys.size||moving)?640:1400):3008;
+   const DPR=capture?cap/Math.max(w,h):Math.min(devicePixelRatio||1,cap/Math.max(w,h));
+   const a=Math.max(2,Math.round(w*DPR)),b=Math.max(2,Math.round(h*DPR));
+   if(canvas.width!==a||canvas.height!==b){canvas.width=a;canvas.height=b}
+   dest.draw(a,b,basis(w,h));
+   walk.href=sceneLink+(ix+1)+','+[((heading%360+540)%360)-180,tilt,angle].map(x=>x.toFixed(4)).join(',')
+ }
+ let raf=0;
+ function repaint(){
+   if(raf)return;
+   raf=requestAnimationFrame(t=>{
+     raf=0;if(!d.open)return;
+     if(moving&&!document.hidden&&!d.hasAttribute('data-wait')){
+       if(last)heading+=Math.min(64,t-last)*.00377;
+       last=t;
+     }
+     paint();if(moving)repaint()
+   })
+ }
+ function run(flag){moving=flag;last=0;play.setAttribute('aria-pressed',String(flag));repaint()}
+ function fold(flag){prints.hidden=!flag;related.setAttribute('aria-expanded',String(flag))}
+ function quiet(flag){
+   d.classList.toggle('quiet',flag);
+   if(flag){fold(false);canvas.focus({preventScroll:true})}
+   for(const q of d.querySelectorAll('.rUI'))q.inert=flag;
+ }
+ function relatedPhotos(){
+    prints.replaceChildren();
+    for(const id of subjects[ix]){
+       const a=photos[id-1];if(!a)continue;
+       const b=document.createElement('button'),im=new Image();
+       im.alt='';im.src=a[3];b.append(im,document.createTextNode(a[0]));
+       b.onclick=()=>{close();show(id-1)};
+       prints.append(b)
+    }
+    prints.scrollLeft=0;
+ }
+ function source(i){return Promise.resolve("img/dome"+(i+1)+".jpg")}
+ async function load(i){
+    ix=(i+records.length)%records.length;
+    keys.clear();reset();fold(false);quiet(false);run(false);
+    const record=records[ix],token=++serial;
+    $('globeIndex').textContent=label(ix+1);$('globeName').textContent=record.name;
+    $('globeCaption').textContent=record.caption;
+    [...wheel.children].forEach((b,j)=>b.setAttribute('aria-current',String(j===ix)));
+    const button=wheel.children[ix];
+    wheel.scrollLeft+=button.getBoundingClientRect().left-wheel.getBoundingClientRect().left+button.clientWidth/2-wheel.clientWidth/2;
+    relatedPhotos();
+    d.setAttribute('data-wait','');d.dataset.place=String(ix+1);
+    note.textContent='正在展开「'+record.name+'」';
+    walk.hidden=true;
+    try{
+       const url=await source(ix,token);
+       if(!d.open||token!==serial)return;
+       if(!dest)dest=setup();
+       dest.free();img=null;
+       const temp=new Image();temp.src=url;
+       await temp.decode();
+       if(!d.open||token!==serial)return;
+       dest.load(temp);img=temp;
+       d.dataset.res=String(temp.naturalWidth);
+       note.textContent='';d.removeAttribute('data-wait');
+       walk.hidden=!live;
+       paint();lastToken=Date.now()
+    }catch(e){if(token===serial){note.textContent='环景暂时无法载入，请检查网络后重试。';img=null}}
+ }
+ for(let i=0;i<records.length;i++){
+   const b=document.createElement('button'),number=document.createElement('small');
+   number.textContent=label(i+1);b.append(number,records[i].name);b.onclick=()=>load(i);wheel.append(b)
+ }
+ function open(i){
+   if(kind)video.pause();
+   if(!d.open)d.showModal();
+   canvas.tabIndex=-1;
+   canvas.focus({preventScroll:true});load(i)
+ }
+ function close(){
+   if(!d.open)return;
+   run(false);keys.clear();serial++;
+   if(ownsScreen&&document.fullscreenElement)document.exitFullscreen?.().catch(()=>{});
+   ownsScreen=false;
+   d.close();img=null;dest?.free();canvas.width=canvas.height=1;tab.focus({preventScroll:true})
+ }
+ function zoom(by){
+   angle=bound(angle*by,19,82);
+   run(false);repaint()
+ }
+ function saveView(){
+   if(!d.open||!img||d.hasAttribute('data-wait'))return;
+   run(false);
+   const rec=records[ix],screen=d.clientWidth/d.clientHeight,aspect=bound(screen,.215,5.2),verticalAngle=degrees(screen);
+   // The source equirectangular has infinite depth of field. Use a pinhole
+   // in Blender too, carrying an editable starting distance for future DOF.
+   const yaw=((heading%360+540)%360)-180;
+   const lens=18/(aspect*Math.tan(verticalAngle*rad*.5));
+   saveCamera({format:'YUNQUE-CAMERA-1',title:rec.name+' · 环景',subject:'panorama',frame:rec.frame,
+      position:rec.p.slice(0,3),angles:[yaw,tilt,0],aspect,verticalAngle,lens,ev:0,offer:false,
+      focus:[2.22,5.44,6.2,18.78,3.7,6.5,4.01][ix],aperture:11});
+ }
+ $('globeLens').onclick=saveView;
+ function send(){
+   if(!d.open||!img||d.hasAttribute('data-wait'))return;
+   run(false);paint(true);
+   let name='霁后 · '+records[ix].name+' · 环景.png';
+   canvas.toBlob(b=>{
+     if(!b)return;
+     const el=document.createElement('a'),url=URL.createObjectURL(b);
+     el.href=url;el.download=name;el.click();setTimeout(()=>URL.revokeObjectURL(url),30000)
+   },'image/png');
+   repaint()
+ }
+ let ownsScreen=false;
+ document.addEventListener('fullscreenchange',()=>{
+   if(!document.fullscreenElement)ownsScreen=false;
+   if(d.open)repaint()
+ });
+ function full(){
+   if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+   else document.documentElement.requestFullscreen?.().then(()=>{ownsScreen=true;repaint()}).catch(()=>{});
+ }
+ $('globePlay').onclick=()=>run(!moving);
+ $('globeClose').onclick=close;$('globeSave').onclick=send;$('globeFull').onclick=full;
+ $('globeFull').hidden=!document.fullscreenEnabled;
+ $('globeReset').onclick=()=>{run(false);reset();repaint()};
+ $('globeIn').onclick=()=>zoom(.812);$('globeOut').onclick=()=>zoom(1/.812);
+ related.onclick=()=>fold(prints.hidden);
+ d.oncancel=e=>{e.preventDefault();close()};
+ function pair(){const [a,b]=[...keys.values()];return Math.hypot(a.x-b.x,a.y-b.y)}
+ let distance=0,tapTime=0;
+ canvas.onpointerdown=e=>{
+   if(e.button!==0)return;
+   canvas.setPointerCapture(e.pointerId);
+   keys.set(e.pointerId,{x:e.clientX,y:e.clientY});
+   run(false);distance=keys.size>1?99:0
+ };
+ canvas.onpointermove=e=>{
+   const p=keys.get(e.pointerId);if(!p)return;
+   const w=canvas.clientWidth,h=canvas.clientHeight;
+   const dx=e.clientX-p.x,dy=e.clientY-p.y;
+   const before=keys.size===2?pair():0;p.x=e.clientX;p.y=e.clientY;
+   distance+=Math.hypot(dx,dy);
+   if(keys.size===2&&before>2)zoom(before/Math.max(pair(),2));
+   if(keys.size!==1)return;
+   const k=2*Math.tan(rad*.5*angle)/(rad*h);
+   heading-=dx*k/Math.max(.42,Math.cos(tilt*rad));tilt=bound(tilt+dy*k,-85,85);
+   repaint()
+ };
+ canvas.onpointerup=e=>{
+   if(!keys.delete(e.pointerId))return;
+   if(!keys.size&&distance<4){
+     if(Date.now()-tapTime<380&&Date.now()-lastToken>350){quiet(false);zoom(angle<34?records[ix].p[6]/angle:.552);tapTime=0;return}
+     if(d.classList.contains('quiet'))quiet(false);
+     else if(!prints.hidden)fold(false);
+     else quiet(true)
+     tapTime=Date.now();
+   }
+   repaint()
+ };
+ canvas.onpointercancel=e=>{keys.delete(e.pointerId);repaint()};
+ canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(bound(e.deltaY*(e.deltaMode===1?.039:.0014),-.27,.27)))},{passive:false});
+ canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();run(false);note.textContent='等待图形设备恢复…'});
+ canvas.addEventListener('webglcontextrestored',()=>{dest=null;if(d.open)load(ix)});
+ window.addEventListener('resize',repaint);
+ document.addEventListener('visibilitychange',()=>{last=0;if(d.open)repaint()});
+ function key(e){
+    if(!d.open)return false;
+    if(e.key==='Tab'||((e.code==='Enter'||e.code==='Space')&&e.target.closest('button,a')))return true;
+    e.preventDefault();
+    if(e.code==='Equal'||e.code==='NumpadAdd')zoom(.9);
+    if(e.code==='Minus'||e.code==='NumpadSubtract')zoom(1/.9);
+    if(['KeyW','KeyA','KeyS','KeyD'].includes(e.code)){
+       run(false);
+       heading+=angle*(e.code==='KeyD'?.104:e.code==='KeyA'?-.104:0);
+       tilt=bound(tilt+angle*(e.code==='KeyW'?.082:e.code==='KeyS'?-.082:0),-85,85);
+       repaint();
+    }
+    if(e.repeat)return true;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')load(ix-1);
+    if(e.key==='ArrowRight')load(ix+1);
+    if(/^[1-7]$/.test(e.key))load(Number(e.key)-1);
+    if(e.code==='KeyF')full();
+    if(e.code==='KeyH')quiet(!d.classList.contains('quiet'));
+    if(e.code==='KeyR')$('globeReset').click();
+    if(e.code==='KeyG'){quiet(false);fold(prints.hidden)}
+    if(e.code==='KeyP')send();
+    if(e.code==='KeyB')saveView();
+    if(e.code==='KeyE'&&!walk.hidden)walk.click();
+    if(e.code==='Space')run(!moving);
+    return true;
+ }
+ return {open,key}
+}
+const sphere=createSphere([
+ {
+  "name": "问云崖",
+  "frame": 1,
+  "p": [
+   0,
+   -21,
+   12.497,
+   0.25,
+   -3.68,
+   0,
+   57
+  ],
+  "caption": "松石之间，望天衡钟楼"
+ },
+ {
+  "name": "天衡钟",
+  "frame": 292,
+  "p": [
+   6.76,
+   39.47,
+   8.24,
+   -34.04,
+   14.7,
+   0,
+   61
+  ],
+  "caption": "仰看重檐和钟身上的铜锈"
+ },
+ {
+  "name": "朱廊",
+  "frame": 480,
+  "p": [
+   8.125,
+   90.66,
+   3.22,
+   1.56,
+   4.32,
+   0,
+   62
+  ],
+  "caption": "斜光透过廊柱，照向格扇"
+ },
+ {
+  "name": "垂虹瀑",
+  "frame": 631,
+  "p": [
+   10.348,
+   134.418,
+   5.14,
+   -6.67,
+   5.67,
+   0,
+   58
+  ],
+  "caption": "水帘下可见石券和远山"
+ },
+ {
+  "name": "栖霞亭",
+  "frame": 1352,
+  "p": [
+   8.55,
+   253.43,
+   1.656,
+   -9.02,
+   6.07,
+   0,
+   61
+  ],
+  "caption": "绕亭看银杏、茶席和远瀑"
+ },
+ {
+  "name": "照影殿",
+  "frame": 1907,
+  "p": [
+   8,
+   223.85,
+   2.14,
+   0,
+   8.41,
+   0,
+   62
+  ],
+  "caption": "近看铜饰和殿内的长明灯"
+ },
+ {
+  "name": "沉碧涧",
+  "frame": 1,
+  "p": [
+   2.723,
+   241.42,
+   0.866,
+   -42.7,
+   -10.56,
+   0,
+   43.11
+  ],
+  "caption": "芦影下的白鹭与水草"
+ }
+]
+,'img');
+const arriving=/^#sphere=([1-7])$/.exec(location.hash);
+if(arriving)queueMicrotask(()=>sphere.open(Number(arriving[1])-1));
+
+window.onkeydown=e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ if(sphere?.key(e)||cutRoom?.keydown(e))return;
+ if(kind){if(e.key==='Escape'&&!document.fullscreenElement)show(n);else if(e.code==='Space'&&e.target!==video){e.preventDefault();video.paused?video.play():video.pause()}return}
+ if(largeKeys(e))return;
+ if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1);
+};
+let x=null,y=0;$('open').ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};
+$('open').ontouchend=e=>{const a=e.changedTouches[0];if(x!==null&&Math.abs(a.clientY-y)<47&&Math.abs(a.clientX-x)>48){e.preventDefault();show(n+(a.clientX<x?1:-1))}x=null};
+const first=photos.findIndex((item,i)=>location.hash==='#plate='+label(i+1));
+const wanted=['tour','river','tea'].findIndex(id=>location.hash==='#film='+id);
+if(wanted<0)show(Math.max(first,0));else play(wanted);
+</script>
+</html>

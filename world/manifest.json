@@ -1,0 +1,419 @@
+{
+  "engine": "world/app-b937bb55c9c1.js",
+  "layout": [
+    [
+      "#recording0",
+      0,
+      1776044
+    ],
+    [
+      "#recording1",
+      1776044,
+      612524
+    ],
+    [
+      "#recording2",
+      2388568,
+      576044
+    ],
+    [
+      "[data-chroma=\"atmosphere\"]",
+      2964612,
+      4434394
+    ],
+    [
+      "[data-chroma=\"response\"]",
+      7399006,
+      76774
+    ],
+    [
+      "[data-chroma=\"localSky\"]",
+      7475780,
+      997971
+    ],
+    [
+      "[data-chroma=\"epidermis\"]",
+      8473751,
+      2023221
+    ],
+    [
+      "[data-chroma=\"loom\"]",
+      10496972,
+      2627515
+    ],
+    [
+      "[data-chroma=\"bark_diff\"]",
+      13124487,
+      154249
+    ],
+    [
+      "[data-chroma=\"bark_disp\"]",
+      13278736,
+      67240
+    ],
+    [
+      "[data-chroma=\"bronze_diff\"]",
+      13345976,
+      119360
+    ],
+    [
+      "[data-chroma=\"bronze_disp\"]",
+      13465336,
+      28778
+    ],
+    [
+      "[data-chroma=\"bronze_rough\"]",
+      13494114,
+      111040
+    ],
+    [
+      "[data-chroma=\"canopy_alpha\"]",
+      13605154,
+      81862
+    ],
+    [
+      "[data-chroma=\"canopy_diff\"]",
+      13687016,
+      194510
+    ],
+    [
+      "[data-chroma=\"cliff_diff\"]",
+      13881526,
+      163585
+    ],
+    [
+      "[data-chroma=\"cliff_disp\"]",
+      14045111,
+      33077
+    ],
+    [
+      "[data-chroma=\"duff_diff\"]",
+      14078188,
+      235420
+    ],
+    [
+      "[data-chroma=\"duff_disp\"]",
+      14313608,
+      64349
+    ],
+    [
+      "[data-chroma=\"earth_diff\"]",
+      14377957,
+      135709
+    ],
+    [
+      "[data-chroma=\"earth_disp\"]",
+      14513666,
+      136417
+    ],
+    [
+      "[data-chroma=\"floor_diff\"]",
+      14650083,
+      41615
+    ],
+    [
+      "[data-chroma=\"floor_disp\"]",
+      14691698,
+      60423
+    ],
+    [
+      "[data-chroma=\"grain_diff\"]",
+      14752121,
+      140953
+    ],
+    [
+      "[data-chroma=\"grain_disp\"]",
+      14893074,
+      77968
+    ],
+    [
+      "[data-chroma=\"grain_rough\"]",
+      14971042,
+      76093
+    ],
+    [
+      "[data-chroma=\"matte_diff\"]",
+      15047135,
+      43290
+    ],
+    [
+      "[data-chroma=\"matte_disp\"]",
+      15090425,
+      11895
+    ],
+    [
+      "[data-chroma=\"plaster_diff\"]",
+      15102320,
+      75070
+    ],
+    [
+      "[data-chroma=\"plaster_disp\"]",
+      15177390,
+      40047
+    ],
+    [
+      "[data-chroma=\"portrait_female\"]",
+      15217437,
+      139206
+    ],
+    [
+      "[data-chroma=\"portrait_male\"]",
+      15356643,
+      119513
+    ],
+    [
+      "[data-chroma=\"rock_diff\"]",
+      15476156,
+      263780
+    ],
+    [
+      "[data-chroma=\"rock_disp\"]",
+      15739936,
+      24852
+    ],
+    [
+      "[data-chroma=\"sand_diff\"]",
+      15764788,
+      211128
+    ],
+    [
+      "[data-chroma=\"sand_disp\"]",
+      15975916,
+      27434
+    ],
+    [
+      "[data-chroma=\"scan_diff\"]",
+      16003350,
+      97377
+    ],
+    [
+      "[data-chroma=\"scan_nor_gl\"]",
+      16100727,
+      175003
+    ],
+    [
+      "[data-chroma=\"scan_rough\"]",
+      16275730,
+      35587
+    ],
+    [
+      "[data-chroma=\"silk_disp\"]",
+      16311317,
+      191224
+    ],
+    [
+      "[data-chroma=\"stone_diff\"]",
+      16502541,
+      147166
+    ],
+    [
+      "[data-chroma=\"stone_disp\"]",
+      16649707,
+      32957
+    ],
+    [
+      "[data-chroma=\"stone_rough\"]",
+      16682664,
+      62884
+    ],
+    [
+      "[data-chroma=\"tables_diff\"]",
+      16745548,
+      67417
+    ],
+    [
+      "[data-chroma=\"wood_diff\"]",
+      16812965,
+      152178
+    ],
+    [
+      "[data-chroma=\"wood_disp\"]",
+      16965143,
+      26904
+    ],
+    [
+      "[data-chroma=\"wood_rough\"]",
+      16992047,
+      37050
+    ],
+    [
+      "[data-chroma=\"wrist\"]",
+      17029097,
+      53542
+    ],
+    [
+      "[data-chroma=\"p2_yun_diff\"]",
+      17082639,
+      3203516
+    ],
+    [
+      "[data-chroma=\"p2_yun_normal\"]",
+      20286155,
+      171850
+    ],
+    [
+      "[data-chroma=\"p2_yun_orm\"]",
+      20458005,
+      534729
+    ],
+    [
+      "[data-chroma=\"p2_qing_diff\"]",
+      20992734,
+      2860226
+    ],
+    [
+      "[data-chroma=\"p2_qing_normal\"]",
+      23852960,
+      280829
+    ],
+    [
+      "[data-chroma=\"p2_qing_orm\"]",
+      24133789,
+      757545
+    ],
+    [
+      "[data-chroma=\"p2_xuan_diff\"]",
+      24891334,
+      2468807
+    ],
+    [
+      "[data-chroma=\"p2_xuan_normal\"]",
+      27360141,
+      174340
+    ],
+    [
+      "[data-chroma=\"p2_xuan_orm\"]",
+      27534481,
+      559206
+    ],
+    [
+      "[data-chroma=\"p2_ye_diff\"]",
+      28093687,
+      2459267
+    ],
+    [
+      "[data-chroma=\"p2_ye_normal\"]",
+      30552954,
+      137459
+    ],
+    [
+      "[data-chroma=\"p2_ye_orm\"]",
+      30690413,
+      472100
+    ],
+    [
+      "#distance",
+      31162513,
+      1546166
+    ],
+    [
+      "#sculpt",
+      32708679,
+      87326353
+    ]
+  ],
+  "files": [
+    {
+      "url": "world/ff3a99ed5154e7ac5e.bin",
+      "offset": 0,
+      "size": 7340032,
+      "sha256": "ff3a99ed5154e7ac5e6905c08fa57bf63eeaa2504ffb7d301817a0aa563d9c35"
+    },
+    {
+      "url": "world/172211d11f438485fe.bin",
+      "offset": 7340032,
+      "size": 7340032,
+      "sha256": "172211d11f438485feba968f4096367cd3b51c7695378c1b13a1292f99418408"
+    },
+    {
+      "url": "world/49b5e9e963de392852.bin",
+      "offset": 14680064,
+      "size": 7340032,
+      "sha256": "49b5e9e963de3928522367534b4118bd8bf3f6583146107edf3c3debbc13210b"
+    },
+    {
+      "url": "world/6a829d0d5452e915ac.bin",
+      "offset": 22020096,
+      "size": 7340032,
+      "sha256": "6a829d0d5452e915ac6421035351b661a37291ff330f5388ca035fa61d63adb8"
+    },
+    {
+      "url": "world/a487bcb95905f9ee57.bin",
+      "offset": 29360128,
+      "size": 7340032,
+      "sha256": "a487bcb95905f9ee579696c654259dcf6d4d14ecbf75680df7430cb56669ee40"
+    },
+    {
+      "url": "world/d629e3ce961a883098.bin",
+      "offset": 36700160,
+      "size": 7340032,
+      "sha256": "d629e3ce961a883098675f51c9bb4ee22320d3a80057fc749cc3b204c6a52b96"
+    },
+    {
+      "url": "world/8c922fce70cbee0c37.bin",
+      "offset": 44040192,
+      "size": 7340032,
+      "sha256": "8c922fce70cbee0c37cdccf0827269c74a332ecd439a59ef43318a96729487f6"
+    },
+    {
+      "url": "world/f62faf4c53756a3d59.bin",
+      "offset": 51380224,
+      "size": 7340032,
+      "sha256": "f62faf4c53756a3d597dc026cd3e7933ee7518a1b53ed2c4db2b5171d917b327"
+    },
+    {
+      "url": "world/a917e4861083351da4.bin",
+      "offset": 58720256,
+      "size": 7340032,
+      "sha256": "a917e4861083351da4ea1cf780fb824159ed141dfeb1fd5f40b74e3e1dcc3bca"
+    },
+    {
+      "url": "world/7be6fcb0b330f62a41.bin",
+      "offset": 66060288,
+      "size": 7340032,
+      "sha256": "7be6fcb0b330f62a4142dc8826ca664f678aebc9ad6249ea8a06ec4a4dba598f"
+    },
+    {
+      "url": "world/6df95680463d9feed5.bin",
+      "offset": 73400320,
+      "size": 7340032,
+      "sha256": "6df95680463d9feed543391e493f6471b00cfb583a2261ae7027c58dfb94aa1f"
+    },
+    {
+      "url": "world/c3327c7ac274735d93.bin",
+      "offset": 80740352,
+      "size": 7340032,
+      "sha256": "c3327c7ac274735d93b2edd73f004d7b8a42ec5a2efce41d2950155bfac0d184"
+    },
+    {
+      "url": "world/9189234cab5f3fdc80.bin",
+      "offset": 88080384,
+      "size": 7340032,
+      "sha256": "9189234cab5f3fdc80f3ac8f4d2f3d4d177311f4d73c0b8b67d3be10858a1ea2"
+    },
+    {
+      "url": "world/1d85618227f57ad498.bin",
+      "offset": 95420416,
+      "size": 7340032,
+      "sha256": "1d85618227f57ad4984e2d73c191ad30c02d3e3170fa0a78359ce2f4c284823f"
+    },
+    {
+      "url": "world/915d339a58d485eb09.bin",
+      "offset": 102760448,
+      "size": 7340032,
+      "sha256": "915d339a58d485eb092755fc36363d3c8d6fa725b405a9e06372f86a6fba4959"
+    },
+    {
+      "url": "world/aa9223293ccdc2c294.bin",
+      "offset": 110100480,
+      "size": 7340032,
+      "sha256": "aa9223293ccdc2c294ef058eb14ac6d15ad7a81a690c01200f798e712f3019a0"
+    },
+    {
+      "url": "world/0c1084860c1d0ce36a.bin",
+      "offset": 117440512,
+      "size": 2594520,
+      "sha256": "0c1084860c1d0ce36af76d982ba29168718fff9f895e2e6cb49bb1c53a50f2ad"
+    }
+  ]
+}
